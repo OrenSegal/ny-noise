@@ -1,9 +1,8 @@
 {
-  "window_start": "2024-11-25",
-  "window_end": "2026-11-22",
+  "window_start": "2024-12-02",
+  "window_end": "2026-11-29",
   "weeks": 104,
   "months": [
-    "2024-11",
     "2024-12",
     "2025-01",
     "2025-02",
@@ -30,14 +29,14 @@
     "2026-11"
   ],
   "h3_resolution": 9,
-  "cells": 6534,
+  "cells": 6535,
   "sources": {
-    "ahv": 6855,
-    "sla": 24757,
+    "ahv": 6826,
+    "sla": 24612,
     "truck": 32939,
     "pluto": 857127,
-    "roads": 34890,
-    "rail": 13572,
+    "roads": 34910,
+    "rail": 13585,
     "points": 1441,
     "parks": 2812,
     "dining": 12797,
