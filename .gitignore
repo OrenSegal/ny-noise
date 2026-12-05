@@ -23,7 +23,10 @@ logs/
 web/node_modules/
 web/dist/
 .vercel/
-.claude/
+# .claude/: share the gate hook and settings.json; keep local state out
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
 
 # Wake the city building tiles, built at deploy by web/scripts/build-tiles.mjs
 web/public/tiles/

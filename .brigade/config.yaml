@@ -1,0 +1,12 @@
+# Commands that prove work is done. Source: .github/workflows/ci.yml (jobs `pipeline` and `web`).
+# .claude/hooks/fast-gates.sh runs each `fast` before git commit and git push.
+# CI runs no Python lint or type check, so the python stack has no `fast` command.
+# `tsc -b` is the type check inside CI's `npm run build`. oxlint (`npm run lint`) is not in CI, so it is not here.
+stacks:
+  python:
+    setup: pip install -r requirements.lock
+    verify: pytest -q
+  web:
+    setup: cd web && npm ci
+    fast: cd web && npx --no-install tsc -b
+    verify: cd web && npm run check && SKIP_TILES=1 npm run build
