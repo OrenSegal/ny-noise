@@ -1,9 +1,9 @@
 {
-  "built_at": "2026-12-02T07:32:53+00:00",
+  "built_at": "2026-12-08T21:46:13+00:00",
   "source": "https://data.cityofnewyork.us/resource/erm2-nwe9.json",
-  "raw_rows": 3716849,
+  "raw_rows": 3728402,
   "zips": 177,
   "first_week": "2021-12-27",
-  "last_week": "2026-11-23",
-  "panel_rows": 45489
+  "last_week": "2026-11-30",
+  "panel_rows": 45666
 }

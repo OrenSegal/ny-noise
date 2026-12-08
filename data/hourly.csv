@@ -1,363 +1,363 @@
 type,dow,hour,n
-Noise,0,0,264
-Noise,0,1,168
-Noise,0,2,147
-Noise,0,3,87
+Noise,0,0,263
+Noise,0,1,172
+Noise,0,2,149
+Noise,0,3,86
 Noise,0,4,72
-Noise,0,5,135
-Noise,0,6,283
-Noise,0,7,423
-Noise,0,8,459
+Noise,0,5,138
+Noise,0,6,280
+Noise,0,7,418
+Noise,0,8,454
 Noise,0,9,510
-Noise,0,10,460
-Noise,0,11,429
-Noise,0,12,339
-Noise,0,13,370
-Noise,0,14,370
-Noise,0,15,374
-Noise,0,16,319
-Noise,0,17,269
-Noise,0,18,430
-Noise,0,19,469
-Noise,0,20,576
-Noise,0,21,695
-Noise,0,22,779
-Noise,0,23,655
-Noise,1,0,569
+Noise,0,10,463
+Noise,0,11,428
+Noise,0,12,341
+Noise,0,13,372
+Noise,0,14,371
+Noise,0,15,375
+Noise,0,16,318
+Noise,0,17,261
+Noise,0,18,437
+Noise,0,19,473
+Noise,0,20,590
+Noise,0,21,700
+Noise,0,22,807
+Noise,0,23,671
+Noise,1,0,577
 Noise,1,1,401
-Noise,1,2,231
-Noise,1,3,188
-Noise,1,4,176
-Noise,1,5,218
-Noise,1,6,388
-Noise,1,7,542
-Noise,1,8,518
-Noise,1,9,534
-Noise,1,10,491
-Noise,1,11,442
-Noise,1,12,377
-Noise,1,13,388
-Noise,1,14,375
-Noise,1,15,310
-Noise,1,16,306
-Noise,1,17,259
-Noise,1,18,396
-Noise,1,19,517
-Noise,1,20,556
-Noise,1,21,667
-Noise,1,22,759
-Noise,1,23,621
-Noise,2,0,553
-Noise,2,1,422
-Noise,2,2,236
-Noise,2,3,162
-Noise,2,4,163
+Noise,1,2,240
+Noise,1,3,189
+Noise,1,4,180
+Noise,1,5,217
+Noise,1,6,392
+Noise,1,7,540
+Noise,1,8,527
+Noise,1,9,533
+Noise,1,10,495
+Noise,1,11,445
+Noise,1,12,381
+Noise,1,13,394
+Noise,1,14,376
+Noise,1,15,305
+Noise,1,16,305
+Noise,1,17,262
+Noise,1,18,400
+Noise,1,19,522
+Noise,1,20,573
+Noise,1,21,674
+Noise,1,22,760
+Noise,1,23,630
+Noise,2,0,546
+Noise,2,1,428
+Noise,2,2,233
+Noise,2,3,166
+Noise,2,4,168
 Noise,2,5,198
-Noise,2,6,386
+Noise,2,6,391
 Noise,2,7,528
-Noise,2,8,527
-Noise,2,9,504
-Noise,2,10,480
-Noise,2,11,423
-Noise,2,12,347
-Noise,2,13,366
-Noise,2,14,349
+Noise,2,8,528
+Noise,2,9,507
+Noise,2,10,487
+Noise,2,11,424
+Noise,2,12,342
+Noise,2,13,371
+Noise,2,14,347
 Noise,2,15,331
-Noise,2,16,288
-Noise,2,17,268
-Noise,2,18,394
-Noise,2,19,506
-Noise,2,20,541
-Noise,2,21,654
-Noise,2,22,749
-Noise,2,23,641
-Noise,3,0,513
-Noise,3,1,375
+Noise,2,16,289
+Noise,2,17,269
+Noise,2,18,400
+Noise,2,19,514
+Noise,2,20,544
+Noise,2,21,668
+Noise,2,22,754
+Noise,2,23,648
+Noise,3,0,530
+Noise,3,1,387
 Noise,3,2,217
-Noise,3,3,143
-Noise,3,4,154
-Noise,3,5,197
-Noise,3,6,361
+Noise,3,3,142
+Noise,3,4,155
+Noise,3,5,201
+Noise,3,6,356
 Noise,3,7,501
 Noise,3,8,504
-Noise,3,9,499
-Noise,3,10,468
-Noise,3,11,405
-Noise,3,12,340
+Noise,3,9,506
+Noise,3,10,467
+Noise,3,11,404
+Noise,3,12,333
 Noise,3,13,350
-Noise,3,14,340
-Noise,3,15,290
+Noise,3,14,341
+Noise,3,15,295
 Noise,3,16,244
-Noise,3,17,262
-Noise,3,18,340
-Noise,3,19,393
-Noise,3,20,490
-Noise,3,21,551
-Noise,3,22,625
-Noise,3,23,597
-Noise,4,0,466
-Noise,4,1,360
+Noise,3,17,268
+Noise,3,18,341
+Noise,3,19,396
+Noise,3,20,486
+Noise,3,21,573
+Noise,3,22,654
+Noise,3,23,605
+Noise,4,0,476
+Noise,4,1,358
 Noise,4,2,210
-Noise,4,3,158
-Noise,4,4,125
-Noise,4,5,159
-Noise,4,6,307
-Noise,4,7,471
+Noise,4,3,164
+Noise,4,4,122
+Noise,4,5,166
+Noise,4,6,311
+Noise,4,7,470
 Noise,4,8,456
-Noise,4,9,478
+Noise,4,9,482
 Noise,4,10,447
 Noise,4,11,442
-Noise,4,12,295
-Noise,4,13,297
-Noise,4,14,355
-Noise,4,15,282
-Noise,4,16,255
-Noise,4,17,214
-Noise,4,18,311
-Noise,4,19,330
-Noise,4,20,340
+Noise,4,12,296
+Noise,4,13,292
+Noise,4,14,358
+Noise,4,15,287
+Noise,4,16,261
+Noise,4,17,216
+Noise,4,18,308
+Noise,4,19,331
+Noise,4,20,342
 Noise,4,21,378
-Noise,4,22,501
-Noise,4,23,408
-Noise,5,0,426
-Noise,5,1,319
-Noise,5,2,199
+Noise,4,22,514
+Noise,4,23,405
+Noise,5,0,425
+Noise,5,1,318
+Noise,5,2,200
 Noise,5,3,145
-Noise,5,4,142
+Noise,5,4,136
 Noise,5,5,86
-Noise,5,6,193
-Noise,5,7,481
-Noise,5,8,1024
-Noise,5,9,1085
-Noise,5,10,753
-Noise,5,11,575
-Noise,5,12,428
-Noise,5,13,391
-Noise,5,14,344
-Noise,5,15,327
-Noise,5,16,279
+Noise,5,6,199
+Noise,5,7,487
+Noise,5,8,1041
+Noise,5,9,1100
+Noise,5,10,761
+Noise,5,11,589
+Noise,5,12,434
+Noise,5,13,393
+Noise,5,14,348
+Noise,5,15,332
+Noise,5,16,283
 Noise,5,17,234
 Noise,5,18,224
-Noise,5,19,261
-Noise,5,20,270
-Noise,5,21,295
-Noise,5,22,297
-Noise,5,23,238
-Noise,6,0,264
-Noise,6,1,191
-Noise,6,2,134
+Noise,5,19,260
+Noise,5,20,268
+Noise,5,21,294
+Noise,5,22,290
+Noise,5,23,239
+Noise,6,0,268
+Noise,6,1,192
+Noise,6,2,132
 Noise,6,3,94
 Noise,6,4,76
 Noise,6,5,74
-Noise,6,6,103
-Noise,6,7,273
-Noise,6,8,582
-Noise,6,9,789
-Noise,6,10,598
-Noise,6,11,433
-Noise,6,12,373
-Noise,6,13,312
-Noise,6,14,297
-Noise,6,15,293
-Noise,6,16,254
-Noise,6,17,237
+Noise,6,6,101
+Noise,6,7,270
+Noise,6,8,586
+Noise,6,9,793
+Noise,6,10,596
+Noise,6,11,435
+Noise,6,12,376
+Noise,6,13,314
+Noise,6,14,304
+Noise,6,15,296
+Noise,6,16,257
+Noise,6,17,239
 Noise,6,18,242
-Noise,6,19,208
-Noise,6,20,265
-Noise,6,21,324
-Noise,6,22,316
+Noise,6,19,204
+Noise,6,20,263
+Noise,6,21,322
+Noise,6,22,315
 Noise,6,23,252
-Noise - Commercial,0,0,765
-Noise - Commercial,0,1,435
+Noise - Commercial,0,0,762
+Noise - Commercial,0,1,432
 Noise - Commercial,0,2,287
-Noise - Commercial,0,3,188
-Noise - Commercial,0,4,130
-Noise - Commercial,0,5,89
+Noise - Commercial,0,3,191
+Noise - Commercial,0,4,134
+Noise - Commercial,0,5,91
 Noise - Commercial,0,6,90
-Noise - Commercial,0,7,68
-Noise - Commercial,0,8,76
-Noise - Commercial,0,9,79
+Noise - Commercial,0,7,71
+Noise - Commercial,0,8,77
+Noise - Commercial,0,9,82
 Noise - Commercial,0,10,73
-Noise - Commercial,0,11,71
-Noise - Commercial,0,12,85
-Noise - Commercial,0,13,81
+Noise - Commercial,0,11,73
+Noise - Commercial,0,12,83
+Noise - Commercial,0,13,83
 Noise - Commercial,0,14,73
-Noise - Commercial,0,15,107
-Noise - Commercial,0,16,119
-Noise - Commercial,0,17,131
-Noise - Commercial,0,18,195
-Noise - Commercial,0,19,225
-Noise - Commercial,0,20,351
-Noise - Commercial,0,21,430
-Noise - Commercial,0,22,678
-Noise - Commercial,0,23,560
-Noise - Commercial,1,0,446
+Noise - Commercial,0,15,109
+Noise - Commercial,0,16,118
+Noise - Commercial,0,17,133
+Noise - Commercial,0,18,196
+Noise - Commercial,0,19,224
+Noise - Commercial,0,20,349
+Noise - Commercial,0,21,431
+Noise - Commercial,0,22,684
+Noise - Commercial,0,23,565
+Noise - Commercial,1,0,462
 Noise - Commercial,1,1,228
-Noise - Commercial,1,2,171
-Noise - Commercial,1,3,96
-Noise - Commercial,1,4,64
-Noise - Commercial,1,5,46
-Noise - Commercial,1,6,102
-Noise - Commercial,1,7,83
-Noise - Commercial,1,8,73
+Noise - Commercial,1,2,173
+Noise - Commercial,1,3,95
+Noise - Commercial,1,4,66
+Noise - Commercial,1,5,47
+Noise - Commercial,1,6,100
+Noise - Commercial,1,7,87
+Noise - Commercial,1,8,74
 Noise - Commercial,1,9,88
-Noise - Commercial,1,10,72
-Noise - Commercial,1,11,113
-Noise - Commercial,1,12,98
-Noise - Commercial,1,13,72
-Noise - Commercial,1,14,81
-Noise - Commercial,1,15,92
-Noise - Commercial,1,16,127
-Noise - Commercial,1,17,140
-Noise - Commercial,1,18,193
-Noise - Commercial,1,19,276
-Noise - Commercial,1,20,360
-Noise - Commercial,1,21,476
-Noise - Commercial,1,22,824
-Noise - Commercial,1,23,782
-Noise - Commercial,2,0,579
-Noise - Commercial,2,1,312
-Noise - Commercial,2,2,185
+Noise - Commercial,1,10,71
+Noise - Commercial,1,11,117
+Noise - Commercial,1,12,96
+Noise - Commercial,1,13,81
+Noise - Commercial,1,14,82
+Noise - Commercial,1,15,97
+Noise - Commercial,1,16,126
+Noise - Commercial,1,17,143
+Noise - Commercial,1,18,190
+Noise - Commercial,1,19,278
+Noise - Commercial,1,20,357
+Noise - Commercial,1,21,478
+Noise - Commercial,1,22,841
+Noise - Commercial,1,23,777
+Noise - Commercial,2,0,582
+Noise - Commercial,2,1,314
+Noise - Commercial,2,2,180
 Noise - Commercial,2,3,81
-Noise - Commercial,2,4,77
-Noise - Commercial,2,5,47
+Noise - Commercial,2,4,76
+Noise - Commercial,2,5,50
 Noise - Commercial,2,6,85
-Noise - Commercial,2,7,98
+Noise - Commercial,2,7,100
 Noise - Commercial,2,8,97
-Noise - Commercial,2,9,85
-Noise - Commercial,2,10,72
+Noise - Commercial,2,9,87
+Noise - Commercial,2,10,73
 Noise - Commercial,2,11,90
-Noise - Commercial,2,12,103
-Noise - Commercial,2,13,93
-Noise - Commercial,2,14,92
-Noise - Commercial,2,15,100
-Noise - Commercial,2,16,97
-Noise - Commercial,2,17,129
-Noise - Commercial,2,18,167
-Noise - Commercial,2,19,266
-Noise - Commercial,2,20,425
-Noise - Commercial,2,21,643
-Noise - Commercial,2,22,992
-Noise - Commercial,2,23,869
-Noise - Commercial,3,0,581
-Noise - Commercial,3,1,336
-Noise - Commercial,3,2,206
-Noise - Commercial,3,3,101
+Noise - Commercial,2,12,104
+Noise - Commercial,2,13,101
+Noise - Commercial,2,14,93
+Noise - Commercial,2,15,102
+Noise - Commercial,2,16,98
+Noise - Commercial,2,17,124
+Noise - Commercial,2,18,171
+Noise - Commercial,2,19,259
+Noise - Commercial,2,20,427
+Noise - Commercial,2,21,649
+Noise - Commercial,2,22,993
+Noise - Commercial,2,23,862
+Noise - Commercial,3,0,583
+Noise - Commercial,3,1,337
+Noise - Commercial,3,2,209
+Noise - Commercial,3,3,99
 Noise - Commercial,3,4,78
-Noise - Commercial,3,5,64
+Noise - Commercial,3,5,62
 Noise - Commercial,3,6,88
-Noise - Commercial,3,7,91
-Noise - Commercial,3,8,80
-Noise - Commercial,3,9,76
-Noise - Commercial,3,10,72
+Noise - Commercial,3,7,92
+Noise - Commercial,3,8,82
+Noise - Commercial,3,9,75
+Noise - Commercial,3,10,71
 Noise - Commercial,3,11,85
-Noise - Commercial,3,12,104
-Noise - Commercial,3,13,87
-Noise - Commercial,3,14,93
-Noise - Commercial,3,15,67
-Noise - Commercial,3,16,120
-Noise - Commercial,3,17,154
-Noise - Commercial,3,18,207
-Noise - Commercial,3,19,298
-Noise - Commercial,3,20,445
-Noise - Commercial,3,21,671
-Noise - Commercial,3,22,1235
-Noise - Commercial,3,23,1103
+Noise - Commercial,3,12,105
+Noise - Commercial,3,13,88
+Noise - Commercial,3,14,96
+Noise - Commercial,3,15,69
+Noise - Commercial,3,16,123
+Noise - Commercial,3,17,155
+Noise - Commercial,3,18,212
+Noise - Commercial,3,19,300
+Noise - Commercial,3,20,447
+Noise - Commercial,3,21,678
+Noise - Commercial,3,22,1240
+Noise - Commercial,3,23,1109
 Noise - Commercial,4,0,781
-Noise - Commercial,4,1,438
-Noise - Commercial,4,2,259
-Noise - Commercial,4,3,147
-Noise - Commercial,4,4,116
-Noise - Commercial,4,5,49
-Noise - Commercial,4,6,73
+Noise - Commercial,4,1,442
+Noise - Commercial,4,2,270
+Noise - Commercial,4,3,151
+Noise - Commercial,4,4,118
+Noise - Commercial,4,5,47
+Noise - Commercial,4,6,71
 Noise - Commercial,4,7,63
-Noise - Commercial,4,8,102
+Noise - Commercial,4,8,104
 Noise - Commercial,4,9,79
-Noise - Commercial,4,10,115
-Noise - Commercial,4,11,92
-Noise - Commercial,4,12,115
-Noise - Commercial,4,13,105
-Noise - Commercial,4,14,107
-Noise - Commercial,4,15,118
-Noise - Commercial,4,16,166
-Noise - Commercial,4,17,211
-Noise - Commercial,4,18,281
+Noise - Commercial,4,10,116
+Noise - Commercial,4,11,101
+Noise - Commercial,4,12,122
+Noise - Commercial,4,13,110
+Noise - Commercial,4,14,109
+Noise - Commercial,4,15,121
+Noise - Commercial,4,16,172
+Noise - Commercial,4,17,217
+Noise - Commercial,4,18,276
 Noise - Commercial,4,19,354
-Noise - Commercial,4,20,574
-Noise - Commercial,4,21,877
-Noise - Commercial,4,22,1905
-Noise - Commercial,4,23,2230
-Noise - Commercial,5,0,1997
-Noise - Commercial,5,1,1364
-Noise - Commercial,5,2,789
-Noise - Commercial,5,3,408
-Noise - Commercial,5,4,238
+Noise - Commercial,4,20,573
+Noise - Commercial,4,21,868
+Noise - Commercial,4,22,1913
+Noise - Commercial,4,23,2233
+Noise - Commercial,5,0,1999
+Noise - Commercial,5,1,1347
+Noise - Commercial,5,2,784
+Noise - Commercial,5,3,409
+Noise - Commercial,5,4,240
 Noise - Commercial,5,5,156
-Noise - Commercial,5,6,121
-Noise - Commercial,5,7,92
-Noise - Commercial,5,8,85
-Noise - Commercial,5,9,139
-Noise - Commercial,5,10,137
-Noise - Commercial,5,11,143
-Noise - Commercial,5,12,157
+Noise - Commercial,5,6,119
+Noise - Commercial,5,7,93
+Noise - Commercial,5,8,82
+Noise - Commercial,5,9,140
+Noise - Commercial,5,10,135
+Noise - Commercial,5,11,146
+Noise - Commercial,5,12,155
 Noise - Commercial,5,13,192
-Noise - Commercial,5,14,215
-Noise - Commercial,5,15,270
+Noise - Commercial,5,14,213
+Noise - Commercial,5,15,272
 Noise - Commercial,5,16,347
-Noise - Commercial,5,17,331
-Noise - Commercial,5,18,413
-Noise - Commercial,5,19,535
-Noise - Commercial,5,20,798
-Noise - Commercial,5,21,1116
-Noise - Commercial,5,22,2461
-Noise - Commercial,5,23,2567
-Noise - Commercial,6,0,2548
-Noise - Commercial,6,1,1870
-Noise - Commercial,6,2,1049
-Noise - Commercial,6,3,598
-Noise - Commercial,6,4,376
-Noise - Commercial,6,5,187
-Noise - Commercial,6,6,109
+Noise - Commercial,5,17,330
+Noise - Commercial,5,18,408
+Noise - Commercial,5,19,540
+Noise - Commercial,5,20,804
+Noise - Commercial,5,21,1117
+Noise - Commercial,5,22,2466
+Noise - Commercial,5,23,2546
+Noise - Commercial,6,0,2557
+Noise - Commercial,6,1,1874
+Noise - Commercial,6,2,1057
+Noise - Commercial,6,3,597
+Noise - Commercial,6,4,380
+Noise - Commercial,6,5,186
+Noise - Commercial,6,6,111
 Noise - Commercial,6,7,72
-Noise - Commercial,6,8,79
-Noise - Commercial,6,9,147
-Noise - Commercial,6,10,147
-Noise - Commercial,6,11,141
-Noise - Commercial,6,12,170
-Noise - Commercial,6,13,209
-Noise - Commercial,6,14,225
-Noise - Commercial,6,15,241
-Noise - Commercial,6,16,312
+Noise - Commercial,6,8,78
+Noise - Commercial,6,9,148
+Noise - Commercial,6,10,145
+Noise - Commercial,6,11,144
+Noise - Commercial,6,12,175
+Noise - Commercial,6,13,210
+Noise - Commercial,6,14,228
+Noise - Commercial,6,15,236
+Noise - Commercial,6,16,310
 Noise - Commercial,6,17,330
-Noise - Commercial,6,18,399
-Noise - Commercial,6,19,527
-Noise - Commercial,6,20,781
-Noise - Commercial,6,21,1069
-Noise - Commercial,6,22,1406
-Noise - Commercial,6,23,1009
+Noise - Commercial,6,18,403
+Noise - Commercial,6,19,519
+Noise - Commercial,6,20,780
+Noise - Commercial,6,21,1066
+Noise - Commercial,6,22,1409
+Noise - Commercial,6,23,1000
 Noise - Helicopter,0,0,4
-Noise - Helicopter,0,1,1
+Noise - Helicopter,0,1,2
 Noise - Helicopter,0,2,4
 Noise - Helicopter,0,3,6
 Noise - Helicopter,0,4,1
 Noise - Helicopter,0,5,4
-Noise - Helicopter,0,6,34
-Noise - Helicopter,0,7,42
-Noise - Helicopter,0,8,29
-Noise - Helicopter,0,9,55
-Noise - Helicopter,0,10,78
-Noise - Helicopter,0,11,60
-Noise - Helicopter,0,12,91
-Noise - Helicopter,0,13,113
+Noise - Helicopter,0,6,30
+Noise - Helicopter,0,7,37
+Noise - Helicopter,0,8,25
+Noise - Helicopter,0,9,53
+Noise - Helicopter,0,10,79
+Noise - Helicopter,0,11,58
+Noise - Helicopter,0,12,88
+Noise - Helicopter,0,13,115
 Noise - Helicopter,0,14,121
-Noise - Helicopter,0,15,99
-Noise - Helicopter,0,16,189
-Noise - Helicopter,0,17,143
-Noise - Helicopter,0,18,114
-Noise - Helicopter,0,19,134
-Noise - Helicopter,0,20,155
+Noise - Helicopter,0,15,92
+Noise - Helicopter,0,16,182
+Noise - Helicopter,0,17,137
+Noise - Helicopter,0,18,103
+Noise - Helicopter,0,19,132
+Noise - Helicopter,0,20,154
 Noise - Helicopter,0,21,35
-Noise - Helicopter,0,22,56
+Noise - Helicopter,0,22,55
 Noise - Helicopter,0,23,38
 Noise - Helicopter,1,0,9
 Noise - Helicopter,1,1,5
@@ -365,22 +365,22 @@ Noise - Helicopter,1,2,1
 Noise - Helicopter,1,3,4
 Noise - Helicopter,1,4,4
 Noise - Helicopter,1,5,4
-Noise - Helicopter,1,6,54
+Noise - Helicopter,1,6,51
 Noise - Helicopter,1,7,74
 Noise - Helicopter,1,8,44
 Noise - Helicopter,1,9,60
-Noise - Helicopter,1,10,66
-Noise - Helicopter,1,11,129
-Noise - Helicopter,1,12,114
+Noise - Helicopter,1,10,67
+Noise - Helicopter,1,11,132
+Noise - Helicopter,1,12,115
 Noise - Helicopter,1,13,88
 Noise - Helicopter,1,14,107
-Noise - Helicopter,1,15,124
-Noise - Helicopter,1,16,169
-Noise - Helicopter,1,17,161
-Noise - Helicopter,1,18,84
+Noise - Helicopter,1,15,126
+Noise - Helicopter,1,16,175
+Noise - Helicopter,1,17,173
+Noise - Helicopter,1,18,95
 Noise - Helicopter,1,19,53
 Noise - Helicopter,1,20,105
-Noise - Helicopter,1,21,59
+Noise - Helicopter,1,21,60
 Noise - Helicopter,1,22,25
 Noise - Helicopter,1,23,14
 Noise - Helicopter,2,0,4
@@ -389,21 +389,21 @@ Noise - Helicopter,2,2,9
 Noise - Helicopter,2,3,5
 Noise - Helicopter,2,4,8
 Noise - Helicopter,2,5,8
-Noise - Helicopter,2,6,64
-Noise - Helicopter,2,7,91
+Noise - Helicopter,2,6,63
+Noise - Helicopter,2,7,82
 Noise - Helicopter,2,8,39
-Noise - Helicopter,2,9,66
-Noise - Helicopter,2,10,107
-Noise - Helicopter,2,11,102
-Noise - Helicopter,2,12,78
-Noise - Helicopter,2,13,94
-Noise - Helicopter,2,14,91
-Noise - Helicopter,2,15,108
-Noise - Helicopter,2,16,134
-Noise - Helicopter,2,17,128
-Noise - Helicopter,2,18,102
-Noise - Helicopter,2,19,119
-Noise - Helicopter,2,20,54
+Noise - Helicopter,2,9,64
+Noise - Helicopter,2,10,108
+Noise - Helicopter,2,11,98
+Noise - Helicopter,2,12,76
+Noise - Helicopter,2,13,91
+Noise - Helicopter,2,14,92
+Noise - Helicopter,2,15,109
+Noise - Helicopter,2,16,136
+Noise - Helicopter,2,17,130
+Noise - Helicopter,2,18,94
+Noise - Helicopter,2,19,113
+Noise - Helicopter,2,20,57
 Noise - Helicopter,2,21,33
 Noise - Helicopter,2,22,25
 Noise - Helicopter,2,23,27
@@ -412,22 +412,22 @@ Noise - Helicopter,3,1,4
 Noise - Helicopter,3,2,4
 Noise - Helicopter,3,4,1
 Noise - Helicopter,3,5,4
-Noise - Helicopter,3,6,44
-Noise - Helicopter,3,7,46
+Noise - Helicopter,3,6,45
+Noise - Helicopter,3,7,47
 Noise - Helicopter,3,8,44
-Noise - Helicopter,3,9,34
-Noise - Helicopter,3,10,76
-Noise - Helicopter,3,11,71
-Noise - Helicopter,3,12,147
-Noise - Helicopter,3,13,98
-Noise - Helicopter,3,14,89
-Noise - Helicopter,3,15,156
-Noise - Helicopter,3,16,179
-Noise - Helicopter,3,17,143
-Noise - Helicopter,3,18,145
-Noise - Helicopter,3,19,63
-Noise - Helicopter,3,20,75
-Noise - Helicopter,3,21,46
+Noise - Helicopter,3,9,33
+Noise - Helicopter,3,10,77
+Noise - Helicopter,3,11,69
+Noise - Helicopter,3,12,139
+Noise - Helicopter,3,13,92
+Noise - Helicopter,3,14,80
+Noise - Helicopter,3,15,146
+Noise - Helicopter,3,16,171
+Noise - Helicopter,3,17,135
+Noise - Helicopter,3,18,140
+Noise - Helicopter,3,19,56
+Noise - Helicopter,3,20,73
+Noise - Helicopter,3,21,45
 Noise - Helicopter,3,22,44
 Noise - Helicopter,3,23,5
 Noise - Helicopter,4,0,7
@@ -437,19 +437,19 @@ Noise - Helicopter,4,3,2
 Noise - Helicopter,4,4,1
 Noise - Helicopter,4,5,2
 Noise - Helicopter,4,6,23
-Noise - Helicopter,4,7,29
+Noise - Helicopter,4,7,25
 Noise - Helicopter,4,8,27
-Noise - Helicopter,4,9,36
+Noise - Helicopter,4,9,37
 Noise - Helicopter,4,10,108
-Noise - Helicopter,4,11,80
-Noise - Helicopter,4,12,78
+Noise - Helicopter,4,11,78
+Noise - Helicopter,4,12,79
 Noise - Helicopter,4,13,87
 Noise - Helicopter,4,14,108
-Noise - Helicopter,4,15,127
-Noise - Helicopter,4,16,113
-Noise - Helicopter,4,17,92
-Noise - Helicopter,4,18,95
-Noise - Helicopter,4,19,121
+Noise - Helicopter,4,15,119
+Noise - Helicopter,4,16,115
+Noise - Helicopter,4,17,93
+Noise - Helicopter,4,18,93
+Noise - Helicopter,4,19,119
 Noise - Helicopter,4,20,90
 Noise - Helicopter,4,21,75
 Noise - Helicopter,4,22,28
@@ -459,48 +459,48 @@ Noise - Helicopter,5,1,4
 Noise - Helicopter,5,2,6
 Noise - Helicopter,5,3,1
 Noise - Helicopter,5,4,5
-Noise - Helicopter,5,5,3
+Noise - Helicopter,5,5,2
 Noise - Helicopter,5,6,3
 Noise - Helicopter,5,7,6
 Noise - Helicopter,5,8,2
 Noise - Helicopter,5,9,12
 Noise - Helicopter,5,10,95
-Noise - Helicopter,5,11,99
-Noise - Helicopter,5,12,97
-Noise - Helicopter,5,13,66
-Noise - Helicopter,5,14,78
-Noise - Helicopter,5,15,134
+Noise - Helicopter,5,11,97
+Noise - Helicopter,5,12,96
+Noise - Helicopter,5,13,63
+Noise - Helicopter,5,14,76
+Noise - Helicopter,5,15,126
 Noise - Helicopter,5,16,89
-Noise - Helicopter,5,17,90
-Noise - Helicopter,5,18,70
-Noise - Helicopter,5,19,119
+Noise - Helicopter,5,17,85
+Noise - Helicopter,5,18,67
+Noise - Helicopter,5,19,116
 Noise - Helicopter,5,20,91
-Noise - Helicopter,5,21,43
-Noise - Helicopter,5,22,19
-Noise - Helicopter,5,23,31
+Noise - Helicopter,5,21,44
+Noise - Helicopter,5,22,18
+Noise - Helicopter,5,23,30
 Noise - Helicopter,6,0,13
 Noise - Helicopter,6,1,8
 Noise - Helicopter,6,2,5
 Noise - Helicopter,6,3,1
-Noise - Helicopter,6,4,6
+Noise - Helicopter,6,4,5
 Noise - Helicopter,6,5,3
-Noise - Helicopter,6,6,6
-Noise - Helicopter,6,7,15
+Noise - Helicopter,6,6,4
+Noise - Helicopter,6,7,14
 Noise - Helicopter,6,8,19
-Noise - Helicopter,6,9,21
-Noise - Helicopter,6,10,32
-Noise - Helicopter,6,11,47
-Noise - Helicopter,6,12,86
-Noise - Helicopter,6,13,134
+Noise - Helicopter,6,9,22
+Noise - Helicopter,6,10,30
+Noise - Helicopter,6,11,41
+Noise - Helicopter,6,12,76
+Noise - Helicopter,6,13,135
 Noise - Helicopter,6,14,95
-Noise - Helicopter,6,15,51
-Noise - Helicopter,6,16,117
-Noise - Helicopter,6,17,81
+Noise - Helicopter,6,15,45
+Noise - Helicopter,6,16,115
+Noise - Helicopter,6,17,82
 Noise - Helicopter,6,18,84
-Noise - Helicopter,6,19,151
-Noise - Helicopter,6,20,113
+Noise - Helicopter,6,19,150
+Noise - Helicopter,6,20,112
 Noise - Helicopter,6,21,62
-Noise - Helicopter,6,22,13
+Noise - Helicopter,6,22,12
 Noise - Helicopter,6,23,12
 Noise - House of Worship,0,0,22
 Noise - House of Worship,0,1,13
@@ -508,26 +508,26 @@ Noise - House of Worship,0,2,12
 Noise - House of Worship,0,3,3
 Noise - House of Worship,0,4,3
 Noise - House of Worship,0,5,3
-Noise - House of Worship,0,6,4
+Noise - House of Worship,0,6,3
 Noise - House of Worship,0,7,4
-Noise - House of Worship,0,8,5
+Noise - House of Worship,0,8,6
 Noise - House of Worship,0,9,16
 Noise - House of Worship,0,10,8
-Noise - House of Worship,0,11,32
+Noise - House of Worship,0,11,31
 Noise - House of Worship,0,12,21
 Noise - House of Worship,0,13,24
-Noise - House of Worship,0,14,21
+Noise - House of Worship,0,14,20
 Noise - House of Worship,0,15,30
 Noise - House of Worship,0,16,35
 Noise - House of Worship,0,17,20
 Noise - House of Worship,0,18,4
 Noise - House of Worship,0,19,5
 Noise - House of Worship,0,20,15
-Noise - House of Worship,0,21,14
+Noise - House of Worship,0,21,13
 Noise - House of Worship,0,22,20
 Noise - House of Worship,0,23,19
 Noise - House of Worship,1,0,37
-Noise - House of Worship,1,1,33
+Noise - House of Worship,1,1,34
 Noise - House of Worship,1,2,11
 Noise - House of Worship,1,3,25
 Noise - House of Worship,1,4,46
@@ -536,39 +536,39 @@ Noise - House of Worship,1,6,19
 Noise - House of Worship,1,7,1
 Noise - House of Worship,1,8,6
 Noise - House of Worship,1,9,33
-Noise - House of Worship,1,10,11
-Noise - House of Worship,1,11,48
-Noise - House of Worship,1,12,27
-Noise - House of Worship,1,13,24
+Noise - House of Worship,1,10,10
+Noise - House of Worship,1,11,46
+Noise - House of Worship,1,12,26
+Noise - House of Worship,1,13,21
 Noise - House of Worship,1,14,18
 Noise - House of Worship,1,15,25
 Noise - House of Worship,1,16,24
-Noise - House of Worship,1,17,26
+Noise - House of Worship,1,17,27
 Noise - House of Worship,1,18,3
-Noise - House of Worship,1,19,9
-Noise - House of Worship,1,20,9
+Noise - House of Worship,1,19,10
+Noise - House of Worship,1,20,11
 Noise - House of Worship,1,21,17
 Noise - House of Worship,1,22,29
 Noise - House of Worship,1,23,17
-Noise - House of Worship,2,0,17
+Noise - House of Worship,2,0,18
 Noise - House of Worship,2,1,26
 Noise - House of Worship,2,2,12
 Noise - House of Worship,2,4,9
 Noise - House of Worship,2,5,42
-Noise - House of Worship,2,6,16
+Noise - House of Worship,2,6,15
 Noise - House of Worship,2,7,13
 Noise - House of Worship,2,8,8
-Noise - House of Worship,2,9,19
+Noise - House of Worship,2,9,18
 Noise - House of Worship,2,10,5
-Noise - House of Worship,2,11,34
+Noise - House of Worship,2,11,35
 Noise - House of Worship,2,12,21
-Noise - House of Worship,2,13,13
+Noise - House of Worship,2,13,12
 Noise - House of Worship,2,14,9
-Noise - House of Worship,2,15,36
-Noise - House of Worship,2,16,35
+Noise - House of Worship,2,15,35
+Noise - House of Worship,2,16,31
 Noise - House of Worship,2,17,13
 Noise - House of Worship,2,18,6
-Noise - House of Worship,2,19,10
+Noise - House of Worship,2,19,11
 Noise - House of Worship,2,20,14
 Noise - House of Worship,2,21,21
 Noise - House of Worship,2,22,29
@@ -585,15 +585,15 @@ Noise - House of Worship,3,8,5
 Noise - House of Worship,3,9,28
 Noise - House of Worship,3,10,16
 Noise - House of Worship,3,11,13
-Noise - House of Worship,3,12,17
-Noise - House of Worship,3,13,13
+Noise - House of Worship,3,12,16
+Noise - House of Worship,3,13,12
 Noise - House of Worship,3,14,17
-Noise - House of Worship,3,15,24
+Noise - House of Worship,3,15,23
 Noise - House of Worship,3,16,23
 Noise - House of Worship,3,17,14
-Noise - House of Worship,3,18,3
+Noise - House of Worship,3,18,4
 Noise - House of Worship,3,19,16
-Noise - House of Worship,3,20,21
+Noise - House of Worship,3,20,20
 Noise - House of Worship,3,21,9
 Noise - House of Worship,3,22,20
 Noise - House of Worship,3,23,6
@@ -606,15 +606,15 @@ Noise - House of Worship,4,5,21
 Noise - House of Worship,4,6,15
 Noise - House of Worship,4,7,3
 Noise - House of Worship,4,8,15
-Noise - House of Worship,4,9,25
-Noise - House of Worship,4,10,11
-Noise - House of Worship,4,11,19
+Noise - House of Worship,4,9,23
+Noise - House of Worship,4,10,9
+Noise - House of Worship,4,11,17
 Noise - House of Worship,4,12,18
-Noise - House of Worship,4,13,32
+Noise - House of Worship,4,13,30
 Noise - House of Worship,4,14,35
 Noise - House of Worship,4,15,3
 Noise - House of Worship,4,16,4
-Noise - House of Worship,4,17,6
+Noise - House of Worship,4,17,7
 Noise - House of Worship,4,18,8
 Noise - House of Worship,4,19,10
 Noise - House of Worship,4,20,20
@@ -632,15 +632,15 @@ Noise - House of Worship,5,8,7
 Noise - House of Worship,5,9,10
 Noise - House of Worship,5,10,6
 Noise - House of Worship,5,11,7
-Noise - House of Worship,5,12,13
-Noise - House of Worship,5,13,15
+Noise - House of Worship,5,12,14
+Noise - House of Worship,5,13,16
 Noise - House of Worship,5,14,15
 Noise - House of Worship,5,15,10
 Noise - House of Worship,5,16,5
 Noise - House of Worship,5,17,3
 Noise - House of Worship,5,18,6
-Noise - House of Worship,5,19,12
-Noise - House of Worship,5,20,12
+Noise - House of Worship,5,19,11
+Noise - House of Worship,5,20,13
 Noise - House of Worship,5,21,11
 Noise - House of Worship,5,22,16
 Noise - House of Worship,5,23,8
@@ -652,44 +652,44 @@ Noise - House of Worship,6,4,2
 Noise - House of Worship,6,5,3
 Noise - House of Worship,6,6,3
 Noise - House of Worship,6,7,4
-Noise - House of Worship,6,8,5
-Noise - House of Worship,6,9,29
-Noise - House of Worship,6,10,17
-Noise - House of Worship,6,11,28
-Noise - House of Worship,6,12,36
-Noise - House of Worship,6,13,31
+Noise - House of Worship,6,8,4
+Noise - House of Worship,6,9,28
+Noise - House of Worship,6,10,16
+Noise - House of Worship,6,11,27
+Noise - House of Worship,6,12,34
+Noise - House of Worship,6,13,32
 Noise - House of Worship,6,14,19
-Noise - House of Worship,6,15,11
-Noise - House of Worship,6,16,15
+Noise - House of Worship,6,15,10
+Noise - House of Worship,6,16,16
 Noise - House of Worship,6,17,7
 Noise - House of Worship,6,18,6
 Noise - House of Worship,6,19,12
-Noise - House of Worship,6,20,12
-Noise - House of Worship,6,21,21
+Noise - House of Worship,6,20,11
+Noise - House of Worship,6,21,22
 Noise - House of Worship,6,22,11
 Noise - House of Worship,6,23,18
-Noise - Park,0,0,107
-Noise - Park,0,1,81
+Noise - Park,0,0,110
+Noise - Park,0,1,80
 Noise - Park,0,2,31
-Noise - Park,0,3,22
+Noise - Park,0,3,23
 Noise - Park,0,4,16
 Noise - Park,0,5,5
 Noise - Park,0,6,11
-Noise - Park,0,7,9
+Noise - Park,0,7,7
 Noise - Park,0,8,7
 Noise - Park,0,9,11
 Noise - Park,0,10,17
-Noise - Park,0,11,10
+Noise - Park,0,11,7
 Noise - Park,0,12,10
 Noise - Park,0,13,11
-Noise - Park,0,14,19
+Noise - Park,0,14,18
 Noise - Park,0,15,30
 Noise - Park,0,16,26
 Noise - Park,0,17,34
 Noise - Park,0,18,53
 Noise - Park,0,19,77
-Noise - Park,0,20,71
-Noise - Park,0,21,143
+Noise - Park,0,20,70
+Noise - Park,0,21,142
 Noise - Park,0,22,121
 Noise - Park,0,23,88
 Noise - Park,1,0,44
@@ -697,31 +697,31 @@ Noise - Park,1,1,36
 Noise - Park,1,2,17
 Noise - Park,1,3,15
 Noise - Park,1,4,1
-Noise - Park,1,5,7
-Noise - Park,1,6,9
-Noise - Park,1,7,8
+Noise - Park,1,5,6
+Noise - Park,1,6,8
+Noise - Park,1,7,7
 Noise - Park,1,8,7
 Noise - Park,1,9,6
 Noise - Park,1,10,7
 Noise - Park,1,11,7
 Noise - Park,1,12,13
 Noise - Park,1,13,11
-Noise - Park,1,14,13
+Noise - Park,1,14,12
 Noise - Park,1,15,24
-Noise - Park,1,16,24
+Noise - Park,1,16,23
 Noise - Park,1,17,26
-Noise - Park,1,18,44
+Noise - Park,1,18,45
 Noise - Park,1,19,57
-Noise - Park,1,20,60
-Noise - Park,1,21,113
-Noise - Park,1,22,91
+Noise - Park,1,20,58
+Noise - Park,1,21,114
+Noise - Park,1,22,93
 Noise - Park,1,23,63
-Noise - Park,2,0,56
-Noise - Park,2,1,27
-Noise - Park,2,2,28
+Noise - Park,2,0,55
+Noise - Park,2,1,26
+Noise - Park,2,2,29
 Noise - Park,2,3,12
 Noise - Park,2,4,12
-Noise - Park,2,5,9
+Noise - Park,2,5,7
 Noise - Park,2,6,5
 Noise - Park,2,7,7
 Noise - Park,2,8,10
@@ -729,39 +729,39 @@ Noise - Park,2,9,13
 Noise - Park,2,10,11
 Noise - Park,2,11,9
 Noise - Park,2,12,12
-Noise - Park,2,13,9
-Noise - Park,2,14,9
+Noise - Park,2,13,10
+Noise - Park,2,14,10
 Noise - Park,2,15,15
-Noise - Park,2,16,25
-Noise - Park,2,17,29
+Noise - Park,2,16,26
+Noise - Park,2,17,30
 Noise - Park,2,18,33
 Noise - Park,2,19,36
 Noise - Park,2,20,53
 Noise - Park,2,21,116
 Noise - Park,2,22,72
 Noise - Park,2,23,61
-Noise - Park,3,0,53
+Noise - Park,3,0,54
 Noise - Park,3,1,32
 Noise - Park,3,2,11
 Noise - Park,3,3,14
-Noise - Park,3,4,9
-Noise - Park,3,5,8
-Noise - Park,3,6,9
+Noise - Park,3,4,8
+Noise - Park,3,5,7
+Noise - Park,3,6,8
 Noise - Park,3,7,8
-Noise - Park,3,8,4
+Noise - Park,3,8,5
 Noise - Park,3,9,15
 Noise - Park,3,10,7
 Noise - Park,3,11,8
 Noise - Park,3,12,13
-Noise - Park,3,13,7
+Noise - Park,3,13,8
 Noise - Park,3,14,9
 Noise - Park,3,15,24
 Noise - Park,3,16,19
-Noise - Park,3,17,23
+Noise - Park,3,17,22
 Noise - Park,3,18,27
 Noise - Park,3,19,44
-Noise - Park,3,20,36
-Noise - Park,3,21,148
+Noise - Park,3,20,37
+Noise - Park,3,21,147
 Noise - Park,3,22,91
 Noise - Park,3,23,74
 Noise - Park,4,0,42
@@ -771,572 +771,572 @@ Noise - Park,4,3,11
 Noise - Park,4,4,5
 Noise - Park,4,5,7
 Noise - Park,4,6,12
-Noise - Park,4,7,7
+Noise - Park,4,7,6
 Noise - Park,4,8,10
 Noise - Park,4,9,10
 Noise - Park,4,10,9
-Noise - Park,4,11,15
+Noise - Park,4,11,14
 Noise - Park,4,12,16
-Noise - Park,4,13,19
-Noise - Park,4,14,21
-Noise - Park,4,15,22
-Noise - Park,4,16,33
+Noise - Park,4,13,20
+Noise - Park,4,14,20
+Noise - Park,4,15,25
+Noise - Park,4,16,34
 Noise - Park,4,17,31
 Noise - Park,4,18,55
 Noise - Park,4,19,65
-Noise - Park,4,20,84
-Noise - Park,4,21,191
-Noise - Park,4,22,176
+Noise - Park,4,20,83
+Noise - Park,4,21,194
+Noise - Park,4,22,174
 Noise - Park,4,23,128
 Noise - Park,5,0,93
-Noise - Park,5,1,65
+Noise - Park,5,1,66
 Noise - Park,5,2,35
-Noise - Park,5,3,22
+Noise - Park,5,3,23
 Noise - Park,5,4,12
-Noise - Park,5,5,22
+Noise - Park,5,5,21
 Noise - Park,5,6,8
-Noise - Park,5,7,13
-Noise - Park,5,8,16
+Noise - Park,5,7,12
+Noise - Park,5,8,15
 Noise - Park,5,9,13
-Noise - Park,5,10,22
+Noise - Park,5,10,21
 Noise - Park,5,11,27
-Noise - Park,5,12,34
-Noise - Park,5,13,67
-Noise - Park,5,14,65
-Noise - Park,5,15,56
-Noise - Park,5,16,69
-Noise - Park,5,17,79
-Noise - Park,5,18,97
-Noise - Park,5,19,127
+Noise - Park,5,12,33
+Noise - Park,5,13,68
+Noise - Park,5,14,68
+Noise - Park,5,15,58
+Noise - Park,5,16,70
+Noise - Park,5,17,80
+Noise - Park,5,18,99
+Noise - Park,5,19,131
 Noise - Park,5,20,162
-Noise - Park,5,21,226
-Noise - Park,5,22,253
+Noise - Park,5,21,236
+Noise - Park,5,22,259
 Noise - Park,5,23,172
-Noise - Park,6,0,131
-Noise - Park,6,1,88
-Noise - Park,6,2,62
-Noise - Park,6,3,44
+Noise - Park,6,0,132
+Noise - Park,6,1,87
+Noise - Park,6,2,63
+Noise - Park,6,3,45
 Noise - Park,6,4,39
 Noise - Park,6,5,24
-Noise - Park,6,6,26
-Noise - Park,6,7,22
+Noise - Park,6,6,25
+Noise - Park,6,7,23
 Noise - Park,6,8,35
-Noise - Park,6,9,19
-Noise - Park,6,10,16
-Noise - Park,6,11,26
+Noise - Park,6,9,18
+Noise - Park,6,10,15
+Noise - Park,6,11,24
 Noise - Park,6,12,24
-Noise - Park,6,13,59
-Noise - Park,6,14,75
-Noise - Park,6,15,110
-Noise - Park,6,16,112
+Noise - Park,6,13,60
+Noise - Park,6,14,76
+Noise - Park,6,15,109
+Noise - Park,6,16,114
 Noise - Park,6,17,140
-Noise - Park,6,18,180
+Noise - Park,6,18,181
 Noise - Park,6,19,211
-Noise - Park,6,20,217
-Noise - Park,6,21,298
-Noise - Park,6,22,233
-Noise - Park,6,23,156
-Noise - Residential,0,0,4296
-Noise - Residential,0,1,2868
-Noise - Residential,0,2,1856
-Noise - Residential,0,3,1456
-Noise - Residential,0,4,1095
-Noise - Residential,0,5,993
-Noise - Residential,0,6,1175
-Noise - Residential,0,7,1145
-Noise - Residential,0,8,1211
-Noise - Residential,0,9,1312
-Noise - Residential,0,10,1326
-Noise - Residential,0,11,1508
-Noise - Residential,0,12,1460
-Noise - Residential,0,13,1453
-Noise - Residential,0,14,1445
-Noise - Residential,0,15,1693
-Noise - Residential,0,16,1893
-Noise - Residential,0,17,2229
-Noise - Residential,0,18,2238
-Noise - Residential,0,19,2656
-Noise - Residential,0,20,3087
-Noise - Residential,0,21,3809
-Noise - Residential,0,22,4625
-Noise - Residential,0,23,4115
-Noise - Residential,1,0,3238
-Noise - Residential,1,1,2098
-Noise - Residential,1,2,1583
-Noise - Residential,1,3,1333
-Noise - Residential,1,4,1130
-Noise - Residential,1,5,1112
-Noise - Residential,1,6,1214
-Noise - Residential,1,7,1215
-Noise - Residential,1,8,1121
-Noise - Residential,1,9,1184
-Noise - Residential,1,10,1168
-Noise - Residential,1,11,1363
-Noise - Residential,1,12,1431
-Noise - Residential,1,13,1504
-Noise - Residential,1,14,1406
-Noise - Residential,1,15,1598
-Noise - Residential,1,16,1923
-Noise - Residential,1,17,2010
-Noise - Residential,1,18,2371
-Noise - Residential,1,19,2778
-Noise - Residential,1,20,3220
-Noise - Residential,1,21,3705
-Noise - Residential,1,22,4513
-Noise - Residential,1,23,4115
-Noise - Residential,2,0,3101
-Noise - Residential,2,1,2252
-Noise - Residential,2,2,1514
-Noise - Residential,2,3,1230
-Noise - Residential,2,4,910
-Noise - Residential,2,5,1013
-Noise - Residential,2,6,1155
-Noise - Residential,2,7,1142
-Noise - Residential,2,8,1157
-Noise - Residential,2,9,1197
-Noise - Residential,2,10,1259
-Noise - Residential,2,11,1385
-Noise - Residential,2,12,1305
-Noise - Residential,2,13,1229
-Noise - Residential,2,14,1324
-Noise - Residential,2,15,1445
-Noise - Residential,2,16,1626
-Noise - Residential,2,17,1733
-Noise - Residential,2,18,2061
-Noise - Residential,2,19,2591
-Noise - Residential,2,20,3022
-Noise - Residential,2,21,3472
-Noise - Residential,2,22,4297
-Noise - Residential,2,23,4018
-Noise - Residential,3,0,3174
-Noise - Residential,3,1,2518
-Noise - Residential,3,2,1741
-Noise - Residential,3,3,1425
-Noise - Residential,3,4,1112
-Noise - Residential,3,5,1000
-Noise - Residential,3,6,1244
-Noise - Residential,3,7,1154
-Noise - Residential,3,8,1294
-Noise - Residential,3,9,1075
-Noise - Residential,3,10,1107
-Noise - Residential,3,11,1183
-Noise - Residential,3,12,1294
-Noise - Residential,3,13,1345
-Noise - Residential,3,14,1340
-Noise - Residential,3,15,1593
-Noise - Residential,3,16,1696
-Noise - Residential,3,17,1852
-Noise - Residential,3,18,2038
-Noise - Residential,3,19,2535
-Noise - Residential,3,20,3008
-Noise - Residential,3,21,3541
-Noise - Residential,3,22,4457
-Noise - Residential,3,23,4061
-Noise - Residential,4,0,3630
-Noise - Residential,4,1,2399
-Noise - Residential,4,2,1672
-Noise - Residential,4,3,1218
-Noise - Residential,4,4,970
-Noise - Residential,4,5,1062
-Noise - Residential,4,6,1117
-Noise - Residential,4,7,1069
-Noise - Residential,4,8,1089
-Noise - Residential,4,9,1247
-Noise - Residential,4,10,1255
-Noise - Residential,4,11,1440
-Noise - Residential,4,12,1330
-Noise - Residential,4,13,1358
-Noise - Residential,4,14,1429
-Noise - Residential,4,15,1558
-Noise - Residential,4,16,1728
-Noise - Residential,4,17,1922
-Noise - Residential,4,18,2346
-Noise - Residential,4,19,2700
-Noise - Residential,4,20,3500
-Noise - Residential,4,21,4352
-Noise - Residential,4,22,6706
-Noise - Residential,4,23,7036
-Noise - Residential,5,0,6315
-Noise - Residential,5,1,4647
-Noise - Residential,5,2,2955
-Noise - Residential,5,3,2258
-Noise - Residential,5,4,1611
-Noise - Residential,5,5,1298
-Noise - Residential,5,6,1099
-Noise - Residential,5,7,1189
-Noise - Residential,5,8,1437
-Noise - Residential,5,9,1749
-Noise - Residential,5,10,1728
-Noise - Residential,5,11,1823
-Noise - Residential,5,12,1834
-Noise - Residential,5,13,1954
-Noise - Residential,5,14,2126
-Noise - Residential,5,15,2216
-Noise - Residential,5,16,2309
-Noise - Residential,5,17,2684
-Noise - Residential,5,18,3012
-Noise - Residential,5,19,3750
-Noise - Residential,5,20,4612
-Noise - Residential,5,21,6192
-Noise - Residential,5,22,10166
-Noise - Residential,5,23,10593
-Noise - Residential,6,0,10273
-Noise - Residential,6,1,7879
-Noise - Residential,6,2,4859
-Noise - Residential,6,3,3256
-Noise - Residential,6,4,2278
-Noise - Residential,6,5,1701
-Noise - Residential,6,6,1251
-Noise - Residential,6,7,1290
-Noise - Residential,6,8,1397
-Noise - Residential,6,9,1644
-Noise - Residential,6,10,1793
-Noise - Residential,6,11,1950
-Noise - Residential,6,12,1866
-Noise - Residential,6,13,1977
-Noise - Residential,6,14,2147
-Noise - Residential,6,15,2398
-Noise - Residential,6,16,2548
-Noise - Residential,6,17,2668
-Noise - Residential,6,18,2935
-Noise - Residential,6,19,3410
-Noise - Residential,6,20,4160
-Noise - Residential,6,21,4946
-Noise - Residential,6,22,6400
-Noise - Residential,6,23,5237
-Noise - Street/Sidewalk,0,0,2499
-Noise - Street/Sidewalk,0,1,1408
-Noise - Street/Sidewalk,0,2,914
-Noise - Street/Sidewalk,0,3,527
-Noise - Street/Sidewalk,0,4,330
+Noise - Park,6,20,218
+Noise - Park,6,21,296
+Noise - Park,6,22,232
+Noise - Park,6,23,153
+Noise - Residential,0,0,4241
+Noise - Residential,0,1,2865
+Noise - Residential,0,2,1830
+Noise - Residential,0,3,1364
+Noise - Residential,0,4,1001
+Noise - Residential,0,5,890
+Noise - Residential,0,6,1072
+Noise - Residential,0,7,1058
+Noise - Residential,0,8,1112
+Noise - Residential,0,9,1210
+Noise - Residential,0,10,1226
+Noise - Residential,0,11,1421
+Noise - Residential,0,12,1360
+Noise - Residential,0,13,1355
+Noise - Residential,0,14,1354
+Noise - Residential,0,15,1626
+Noise - Residential,0,16,1842
+Noise - Residential,0,17,2137
+Noise - Residential,0,18,2142
+Noise - Residential,0,19,2567
+Noise - Residential,0,20,2995
+Noise - Residential,0,21,3725
+Noise - Residential,0,22,4548
+Noise - Residential,0,23,4071
+Noise - Residential,1,0,3180
+Noise - Residential,1,1,2032
+Noise - Residential,1,2,1536
+Noise - Residential,1,3,1249
+Noise - Residential,1,4,1044
+Noise - Residential,1,5,1016
+Noise - Residential,1,6,1127
+Noise - Residential,1,7,1134
+Noise - Residential,1,8,1026
+Noise - Residential,1,9,1130
+Noise - Residential,1,10,1126
+Noise - Residential,1,11,1315
+Noise - Residential,1,12,1340
+Noise - Residential,1,13,1410
+Noise - Residential,1,14,1317
+Noise - Residential,1,15,1506
+Noise - Residential,1,16,1829
+Noise - Residential,1,17,1920
+Noise - Residential,1,18,2273
+Noise - Residential,1,19,2688
+Noise - Residential,1,20,3112
+Noise - Residential,1,21,3612
+Noise - Residential,1,22,4427
+Noise - Residential,1,23,4017
+Noise - Residential,2,0,3056
+Noise - Residential,2,1,2197
+Noise - Residential,2,2,1429
+Noise - Residential,2,3,1135
+Noise - Residential,2,4,820
+Noise - Residential,2,5,934
+Noise - Residential,2,6,1062
+Noise - Residential,2,7,1052
+Noise - Residential,2,8,1069
+Noise - Residential,2,9,1106
+Noise - Residential,2,10,1173
+Noise - Residential,2,11,1292
+Noise - Residential,2,12,1281
+Noise - Residential,2,13,1162
+Noise - Residential,2,14,1266
+Noise - Residential,2,15,1392
+Noise - Residential,2,16,1521
+Noise - Residential,2,17,1644
+Noise - Residential,2,18,1965
+Noise - Residential,2,19,2498
+Noise - Residential,2,20,2954
+Noise - Residential,2,21,3404
+Noise - Residential,2,22,4224
+Noise - Residential,2,23,3929
+Noise - Residential,3,0,3126
+Noise - Residential,3,1,2436
+Noise - Residential,3,2,1651
+Noise - Residential,3,3,1330
+Noise - Residential,3,4,1018
+Noise - Residential,3,5,914
+Noise - Residential,3,6,1152
+Noise - Residential,3,7,1072
+Noise - Residential,3,8,1195
+Noise - Residential,3,9,1045
+Noise - Residential,3,10,1064
+Noise - Residential,3,11,1115
+Noise - Residential,3,12,1206
+Noise - Residential,3,13,1262
+Noise - Residential,3,14,1246
+Noise - Residential,3,15,1493
+Noise - Residential,3,16,1608
+Noise - Residential,3,17,1761
+Noise - Residential,3,18,1938
+Noise - Residential,3,19,2444
+Noise - Residential,3,20,2936
+Noise - Residential,3,21,3468
+Noise - Residential,3,22,4371
+Noise - Residential,3,23,3964
+Noise - Residential,4,0,3582
+Noise - Residential,4,1,2360
+Noise - Residential,4,2,1629
+Noise - Residential,4,3,1220
+Noise - Residential,4,4,961
+Noise - Residential,4,5,972
+Noise - Residential,4,6,1024
+Noise - Residential,4,7,981
+Noise - Residential,4,8,1012
+Noise - Residential,4,9,1168
+Noise - Residential,4,10,1188
+Noise - Residential,4,11,1359
+Noise - Residential,4,12,1251
+Noise - Residential,4,13,1328
+Noise - Residential,4,14,1392
+Noise - Residential,4,15,1521
+Noise - Residential,4,16,1729
+Noise - Residential,4,17,1873
+Noise - Residential,4,18,2242
+Noise - Residential,4,19,2628
+Noise - Residential,4,20,3423
+Noise - Residential,4,21,4259
+Noise - Residential,4,22,6622
+Noise - Residential,4,23,6943
+Noise - Residential,5,0,6212
+Noise - Residential,5,1,4578
+Noise - Residential,5,2,2901
+Noise - Residential,5,3,2187
+Noise - Residential,5,4,1526
+Noise - Residential,5,5,1188
+Noise - Residential,5,6,1003
+Noise - Residential,5,7,1098
+Noise - Residential,5,8,1356
+Noise - Residential,5,9,1681
+Noise - Residential,5,10,1639
+Noise - Residential,5,11,1720
+Noise - Residential,5,12,1744
+Noise - Residential,5,13,1876
+Noise - Residential,5,14,2036
+Noise - Residential,5,15,2142
+Noise - Residential,5,16,2222
+Noise - Residential,5,17,2620
+Noise - Residential,5,18,2933
+Noise - Residential,5,19,3676
+Noise - Residential,5,20,4547
+Noise - Residential,5,21,6106
+Noise - Residential,5,22,10066
+Noise - Residential,5,23,10532
+Noise - Residential,6,0,10203
+Noise - Residential,6,1,7803
+Noise - Residential,6,2,4782
+Noise - Residential,6,3,3180
+Noise - Residential,6,4,2241
+Noise - Residential,6,5,1661
+Noise - Residential,6,6,1197
+Noise - Residential,6,7,1209
+Noise - Residential,6,8,1291
+Noise - Residential,6,9,1559
+Noise - Residential,6,10,1702
+Noise - Residential,6,11,1879
+Noise - Residential,6,12,1797
+Noise - Residential,6,13,1919
+Noise - Residential,6,14,2087
+Noise - Residential,6,15,2308
+Noise - Residential,6,16,2467
+Noise - Residential,6,17,2567
+Noise - Residential,6,18,2849
+Noise - Residential,6,19,3318
+Noise - Residential,6,20,4099
+Noise - Residential,6,21,4884
+Noise - Residential,6,22,6290
+Noise - Residential,6,23,5132
+Noise - Street/Sidewalk,0,0,2508
+Noise - Street/Sidewalk,0,1,1409
+Noise - Street/Sidewalk,0,2,912
+Noise - Street/Sidewalk,0,3,529
+Noise - Street/Sidewalk,0,4,331
 Noise - Street/Sidewalk,0,5,236
-Noise - Street/Sidewalk,0,6,184
+Noise - Street/Sidewalk,0,6,177
 Noise - Street/Sidewalk,0,7,227
-Noise - Street/Sidewalk,0,8,210
-Noise - Street/Sidewalk,0,9,243
-Noise - Street/Sidewalk,0,10,264
-Noise - Street/Sidewalk,0,11,306
-Noise - Street/Sidewalk,0,12,351
-Noise - Street/Sidewalk,0,13,344
-Noise - Street/Sidewalk,0,14,444
-Noise - Street/Sidewalk,0,15,446
-Noise - Street/Sidewalk,0,16,605
+Noise - Street/Sidewalk,0,8,211
+Noise - Street/Sidewalk,0,9,240
+Noise - Street/Sidewalk,0,10,266
+Noise - Street/Sidewalk,0,11,305
+Noise - Street/Sidewalk,0,12,356
+Noise - Street/Sidewalk,0,13,339
+Noise - Street/Sidewalk,0,14,450
+Noise - Street/Sidewalk,0,15,451
+Noise - Street/Sidewalk,0,16,596
 Noise - Street/Sidewalk,0,17,730
-Noise - Street/Sidewalk,0,18,871
-Noise - Street/Sidewalk,0,19,1140
-Noise - Street/Sidewalk,0,20,1358
-Noise - Street/Sidewalk,0,21,1880
-Noise - Street/Sidewalk,0,22,2299
-Noise - Street/Sidewalk,0,23,1849
-Noise - Street/Sidewalk,1,0,1412
-Noise - Street/Sidewalk,1,1,757
-Noise - Street/Sidewalk,1,2,490
-Noise - Street/Sidewalk,1,3,338
-Noise - Street/Sidewalk,1,4,222
-Noise - Street/Sidewalk,1,5,162
-Noise - Street/Sidewalk,1,6,121
+Noise - Street/Sidewalk,0,18,879
+Noise - Street/Sidewalk,0,19,1137
+Noise - Street/Sidewalk,0,20,1349
+Noise - Street/Sidewalk,0,21,1877
+Noise - Street/Sidewalk,0,22,2323
+Noise - Street/Sidewalk,0,23,1873
+Noise - Street/Sidewalk,1,0,1426
+Noise - Street/Sidewalk,1,1,759
+Noise - Street/Sidewalk,1,2,492
+Noise - Street/Sidewalk,1,3,340
+Noise - Street/Sidewalk,1,4,223
+Noise - Street/Sidewalk,1,5,160
+Noise - Street/Sidewalk,1,6,123
 Noise - Street/Sidewalk,1,7,195
 Noise - Street/Sidewalk,1,8,238
-Noise - Street/Sidewalk,1,9,233
-Noise - Street/Sidewalk,1,10,224
-Noise - Street/Sidewalk,1,11,273
-Noise - Street/Sidewalk,1,12,364
-Noise - Street/Sidewalk,1,13,353
-Noise - Street/Sidewalk,1,14,391
-Noise - Street/Sidewalk,1,15,475
-Noise - Street/Sidewalk,1,16,573
-Noise - Street/Sidewalk,1,17,685
-Noise - Street/Sidewalk,1,18,840
-Noise - Street/Sidewalk,1,19,1139
-Noise - Street/Sidewalk,1,20,1431
-Noise - Street/Sidewalk,1,21,1990
-Noise - Street/Sidewalk,1,22,2277
-Noise - Street/Sidewalk,1,23,1936
-Noise - Street/Sidewalk,2,0,1385
-Noise - Street/Sidewalk,2,1,904
-Noise - Street/Sidewalk,2,2,532
-Noise - Street/Sidewalk,2,3,375
-Noise - Street/Sidewalk,2,4,259
+Noise - Street/Sidewalk,1,9,227
+Noise - Street/Sidewalk,1,10,225
+Noise - Street/Sidewalk,1,11,274
+Noise - Street/Sidewalk,1,12,368
+Noise - Street/Sidewalk,1,13,354
+Noise - Street/Sidewalk,1,14,395
+Noise - Street/Sidewalk,1,15,478
+Noise - Street/Sidewalk,1,16,581
+Noise - Street/Sidewalk,1,17,694
+Noise - Street/Sidewalk,1,18,850
+Noise - Street/Sidewalk,1,19,1132
+Noise - Street/Sidewalk,1,20,1442
+Noise - Street/Sidewalk,1,21,1996
+Noise - Street/Sidewalk,1,22,2284
+Noise - Street/Sidewalk,1,23,1948
+Noise - Street/Sidewalk,2,0,1395
+Noise - Street/Sidewalk,2,1,906
+Noise - Street/Sidewalk,2,2,536
+Noise - Street/Sidewalk,2,3,376
+Noise - Street/Sidewalk,2,4,262
 Noise - Street/Sidewalk,2,5,156
-Noise - Street/Sidewalk,2,6,146
-Noise - Street/Sidewalk,2,7,224
-Noise - Street/Sidewalk,2,8,239
-Noise - Street/Sidewalk,2,9,247
-Noise - Street/Sidewalk,2,10,267
+Noise - Street/Sidewalk,2,6,144
+Noise - Street/Sidewalk,2,7,232
+Noise - Street/Sidewalk,2,8,242
+Noise - Street/Sidewalk,2,9,249
+Noise - Street/Sidewalk,2,10,269
 Noise - Street/Sidewalk,2,11,282
-Noise - Street/Sidewalk,2,12,341
-Noise - Street/Sidewalk,2,13,353
+Noise - Street/Sidewalk,2,12,340
+Noise - Street/Sidewalk,2,13,352
 Noise - Street/Sidewalk,2,14,360
-Noise - Street/Sidewalk,2,15,479
-Noise - Street/Sidewalk,2,16,632
-Noise - Street/Sidewalk,2,17,663
+Noise - Street/Sidewalk,2,15,475
+Noise - Street/Sidewalk,2,16,645
+Noise - Street/Sidewalk,2,17,676
 Noise - Street/Sidewalk,2,18,890
-Noise - Street/Sidewalk,2,19,1057
-Noise - Street/Sidewalk,2,20,1308
-Noise - Street/Sidewalk,2,21,1798
-Noise - Street/Sidewalk,2,22,2186
-Noise - Street/Sidewalk,2,23,1858
-Noise - Street/Sidewalk,3,0,1549
-Noise - Street/Sidewalk,3,1,889
-Noise - Street/Sidewalk,3,2,539
-Noise - Street/Sidewalk,3,3,331
-Noise - Street/Sidewalk,3,4,227
+Noise - Street/Sidewalk,2,19,1064
+Noise - Street/Sidewalk,2,20,1307
+Noise - Street/Sidewalk,2,21,1806
+Noise - Street/Sidewalk,2,22,2193
+Noise - Street/Sidewalk,2,23,1865
+Noise - Street/Sidewalk,3,0,1555
+Noise - Street/Sidewalk,3,1,892
+Noise - Street/Sidewalk,3,2,541
+Noise - Street/Sidewalk,3,3,334
+Noise - Street/Sidewalk,3,4,228
 Noise - Street/Sidewalk,3,5,169
-Noise - Street/Sidewalk,3,6,165
-Noise - Street/Sidewalk,3,7,203
-Noise - Street/Sidewalk,3,8,228
-Noise - Street/Sidewalk,3,9,280
-Noise - Street/Sidewalk,3,10,251
-Noise - Street/Sidewalk,3,11,303
-Noise - Street/Sidewalk,3,12,368
+Noise - Street/Sidewalk,3,6,164
+Noise - Street/Sidewalk,3,7,208
+Noise - Street/Sidewalk,3,8,223
+Noise - Street/Sidewalk,3,9,285
+Noise - Street/Sidewalk,3,10,255
+Noise - Street/Sidewalk,3,11,302
+Noise - Street/Sidewalk,3,12,362
 Noise - Street/Sidewalk,3,13,385
 Noise - Street/Sidewalk,3,14,358
 Noise - Street/Sidewalk,3,15,483
-Noise - Street/Sidewalk,3,16,636
-Noise - Street/Sidewalk,3,17,743
+Noise - Street/Sidewalk,3,16,641
+Noise - Street/Sidewalk,3,17,746
 Noise - Street/Sidewalk,3,18,928
-Noise - Street/Sidewalk,3,19,1135
-Noise - Street/Sidewalk,3,20,1438
-Noise - Street/Sidewalk,3,21,1979
-Noise - Street/Sidewalk,3,22,2379
-Noise - Street/Sidewalk,3,23,1920
-Noise - Street/Sidewalk,4,0,1567
-Noise - Street/Sidewalk,4,1,993
-Noise - Street/Sidewalk,4,2,587
-Noise - Street/Sidewalk,4,3,356
-Noise - Street/Sidewalk,4,4,279
-Noise - Street/Sidewalk,4,5,165
+Noise - Street/Sidewalk,3,19,1168
+Noise - Street/Sidewalk,3,20,1449
+Noise - Street/Sidewalk,3,21,1994
+Noise - Street/Sidewalk,3,22,2395
+Noise - Street/Sidewalk,3,23,1928
+Noise - Street/Sidewalk,4,0,1590
+Noise - Street/Sidewalk,4,1,1002
+Noise - Street/Sidewalk,4,2,590
+Noise - Street/Sidewalk,4,3,360
+Noise - Street/Sidewalk,4,4,278
+Noise - Street/Sidewalk,4,5,167
 Noise - Street/Sidewalk,4,6,161
-Noise - Street/Sidewalk,4,7,173
-Noise - Street/Sidewalk,4,8,223
-Noise - Street/Sidewalk,4,9,243
-Noise - Street/Sidewalk,4,10,272
-Noise - Street/Sidewalk,4,11,337
-Noise - Street/Sidewalk,4,12,445
-Noise - Street/Sidewalk,4,13,430
-Noise - Street/Sidewalk,4,14,477
-Noise - Street/Sidewalk,4,15,681
-Noise - Street/Sidewalk,4,16,830
-Noise - Street/Sidewalk,4,17,995
-Noise - Street/Sidewalk,4,18,1133
-Noise - Street/Sidewalk,4,19,1557
-Noise - Street/Sidewalk,4,20,2133
-Noise - Street/Sidewalk,4,21,2749
-Noise - Street/Sidewalk,4,22,3877
-Noise - Street/Sidewalk,4,23,4124
-Noise - Street/Sidewalk,5,0,3755
-Noise - Street/Sidewalk,5,1,2653
-Noise - Street/Sidewalk,5,2,1622
-Noise - Street/Sidewalk,5,3,1115
-Noise - Street/Sidewalk,5,4,888
-Noise - Street/Sidewalk,5,5,451
-Noise - Street/Sidewalk,5,6,248
+Noise - Street/Sidewalk,4,7,178
+Noise - Street/Sidewalk,4,8,220
+Noise - Street/Sidewalk,4,9,245
+Noise - Street/Sidewalk,4,10,273
+Noise - Street/Sidewalk,4,11,347
+Noise - Street/Sidewalk,4,12,451
+Noise - Street/Sidewalk,4,13,428
+Noise - Street/Sidewalk,4,14,484
+Noise - Street/Sidewalk,4,15,687
+Noise - Street/Sidewalk,4,16,841
+Noise - Street/Sidewalk,4,17,1003
+Noise - Street/Sidewalk,4,18,1138
+Noise - Street/Sidewalk,4,19,1565
+Noise - Street/Sidewalk,4,20,2146
+Noise - Street/Sidewalk,4,21,2762
+Noise - Street/Sidewalk,4,22,3890
+Noise - Street/Sidewalk,4,23,4126
+Noise - Street/Sidewalk,5,0,3770
+Noise - Street/Sidewalk,5,1,2650
+Noise - Street/Sidewalk,5,2,1620
+Noise - Street/Sidewalk,5,3,1120
+Noise - Street/Sidewalk,5,4,892
+Noise - Street/Sidewalk,5,5,449
+Noise - Street/Sidewalk,5,6,253
 Noise - Street/Sidewalk,5,7,258
 Noise - Street/Sidewalk,5,8,358
-Noise - Street/Sidewalk,5,9,407
-Noise - Street/Sidewalk,5,10,472
-Noise - Street/Sidewalk,5,11,602
-Noise - Street/Sidewalk,5,12,780
-Noise - Street/Sidewalk,5,13,905
+Noise - Street/Sidewalk,5,9,412
+Noise - Street/Sidewalk,5,10,469
+Noise - Street/Sidewalk,5,11,603
+Noise - Street/Sidewalk,5,12,785
+Noise - Street/Sidewalk,5,13,910
 Noise - Street/Sidewalk,5,14,934
-Noise - Street/Sidewalk,5,15,996
-Noise - Street/Sidewalk,5,16,1162
-Noise - Street/Sidewalk,5,17,1381
-Noise - Street/Sidewalk,5,18,1581
-Noise - Street/Sidewalk,5,19,2041
-Noise - Street/Sidewalk,5,20,2599
-Noise - Street/Sidewalk,5,21,3413
-Noise - Street/Sidewalk,5,22,4960
-Noise - Street/Sidewalk,5,23,4796
-Noise - Street/Sidewalk,6,0,4552
-Noise - Street/Sidewalk,6,1,3308
-Noise - Street/Sidewalk,6,2,2223
-Noise - Street/Sidewalk,6,3,1603
-Noise - Street/Sidewalk,6,4,1299
-Noise - Street/Sidewalk,6,5,697
+Noise - Street/Sidewalk,5,15,1014
+Noise - Street/Sidewalk,5,16,1198
+Noise - Street/Sidewalk,5,17,1399
+Noise - Street/Sidewalk,5,18,1608
+Noise - Street/Sidewalk,5,19,2067
+Noise - Street/Sidewalk,5,20,2621
+Noise - Street/Sidewalk,5,21,3447
+Noise - Street/Sidewalk,5,22,4996
+Noise - Street/Sidewalk,5,23,4851
+Noise - Street/Sidewalk,6,0,4577
+Noise - Street/Sidewalk,6,1,3306
+Noise - Street/Sidewalk,6,2,2238
+Noise - Street/Sidewalk,6,3,1624
+Noise - Street/Sidewalk,6,4,1316
+Noise - Street/Sidewalk,6,5,699
 Noise - Street/Sidewalk,6,6,440
-Noise - Street/Sidewalk,6,7,371
-Noise - Street/Sidewalk,6,8,308
-Noise - Street/Sidewalk,6,9,282
-Noise - Street/Sidewalk,6,10,385
-Noise - Street/Sidewalk,6,11,432
-Noise - Street/Sidewalk,6,12,565
+Noise - Street/Sidewalk,6,7,368
+Noise - Street/Sidewalk,6,8,315
+Noise - Street/Sidewalk,6,9,283
+Noise - Street/Sidewalk,6,10,389
+Noise - Street/Sidewalk,6,11,427
+Noise - Street/Sidewalk,6,12,570
 Noise - Street/Sidewalk,6,13,711
-Noise - Street/Sidewalk,6,14,953
-Noise - Street/Sidewalk,6,15,1065
-Noise - Street/Sidewalk,6,16,1288
-Noise - Street/Sidewalk,6,17,1562
-Noise - Street/Sidewalk,6,18,1810
-Noise - Street/Sidewalk,6,19,2339
-Noise - Street/Sidewalk,6,20,3150
-Noise - Street/Sidewalk,6,21,3774
-Noise - Street/Sidewalk,6,22,4380
-Noise - Street/Sidewalk,6,23,3338
-Noise - Vehicle,0,0,556
-Noise - Vehicle,0,1,312
-Noise - Vehicle,0,2,198
-Noise - Vehicle,0,3,148
-Noise - Vehicle,0,4,132
-Noise - Vehicle,0,5,113
-Noise - Vehicle,0,6,144
-Noise - Vehicle,0,7,156
-Noise - Vehicle,0,8,242
-Noise - Vehicle,0,9,273
+Noise - Street/Sidewalk,6,14,950
+Noise - Street/Sidewalk,6,15,1075
+Noise - Street/Sidewalk,6,16,1304
+Noise - Street/Sidewalk,6,17,1574
+Noise - Street/Sidewalk,6,18,1823
+Noise - Street/Sidewalk,6,19,2334
+Noise - Street/Sidewalk,6,20,3152
+Noise - Street/Sidewalk,6,21,3781
+Noise - Street/Sidewalk,6,22,4367
+Noise - Street/Sidewalk,6,23,3329
+Noise - Vehicle,0,0,550
+Noise - Vehicle,0,1,313
+Noise - Vehicle,0,2,197
+Noise - Vehicle,0,3,149
+Noise - Vehicle,0,4,130
+Noise - Vehicle,0,5,112
+Noise - Vehicle,0,6,143
+Noise - Vehicle,0,7,158
+Noise - Vehicle,0,8,246
+Noise - Vehicle,0,9,276
 Noise - Vehicle,0,10,197
-Noise - Vehicle,0,11,188
+Noise - Vehicle,0,11,182
 Noise - Vehicle,0,12,203
-Noise - Vehicle,0,13,188
-Noise - Vehicle,0,14,227
-Noise - Vehicle,0,15,267
-Noise - Vehicle,0,16,284
+Noise - Vehicle,0,13,189
+Noise - Vehicle,0,14,225
+Noise - Vehicle,0,15,264
+Noise - Vehicle,0,16,286
 Noise - Vehicle,0,17,335
-Noise - Vehicle,0,18,335
-Noise - Vehicle,0,19,378
-Noise - Vehicle,0,20,390
-Noise - Vehicle,0,21,457
-Noise - Vehicle,0,22,472
-Noise - Vehicle,0,23,417
+Noise - Vehicle,0,18,334
+Noise - Vehicle,0,19,379
+Noise - Vehicle,0,20,388
+Noise - Vehicle,0,21,460
+Noise - Vehicle,0,22,477
+Noise - Vehicle,0,23,415
 Noise - Vehicle,1,0,316
-Noise - Vehicle,1,1,199
-Noise - Vehicle,1,2,141
-Noise - Vehicle,1,3,111
+Noise - Vehicle,1,1,202
+Noise - Vehicle,1,2,142
+Noise - Vehicle,1,3,110
 Noise - Vehicle,1,4,88
-Noise - Vehicle,1,5,121
-Noise - Vehicle,1,6,146
+Noise - Vehicle,1,5,122
+Noise - Vehicle,1,6,147
 Noise - Vehicle,1,7,149
-Noise - Vehicle,1,8,267
-Noise - Vehicle,1,9,244
-Noise - Vehicle,1,10,206
-Noise - Vehicle,1,11,253
-Noise - Vehicle,1,12,221
+Noise - Vehicle,1,8,262
+Noise - Vehicle,1,9,246
+Noise - Vehicle,1,10,201
+Noise - Vehicle,1,11,247
+Noise - Vehicle,1,12,225
 Noise - Vehicle,1,13,193
-Noise - Vehicle,1,14,236
-Noise - Vehicle,1,15,305
-Noise - Vehicle,1,16,303
-Noise - Vehicle,1,17,282
+Noise - Vehicle,1,14,239
+Noise - Vehicle,1,15,303
+Noise - Vehicle,1,16,315
+Noise - Vehicle,1,17,279
 Noise - Vehicle,1,18,331
-Noise - Vehicle,1,19,443
-Noise - Vehicle,1,20,425
-Noise - Vehicle,1,21,501
-Noise - Vehicle,1,22,535
-Noise - Vehicle,1,23,460
-Noise - Vehicle,2,0,387
-Noise - Vehicle,2,1,227
-Noise - Vehicle,2,2,180
+Noise - Vehicle,1,19,445
+Noise - Vehicle,1,20,427
+Noise - Vehicle,1,21,502
+Noise - Vehicle,1,22,538
+Noise - Vehicle,1,23,455
+Noise - Vehicle,2,0,390
+Noise - Vehicle,2,1,230
+Noise - Vehicle,2,2,184
 Noise - Vehicle,2,3,102
 Noise - Vehicle,2,4,133
-Noise - Vehicle,2,5,139
-Noise - Vehicle,2,6,162
-Noise - Vehicle,2,7,178
-Noise - Vehicle,2,8,228
-Noise - Vehicle,2,9,233
-Noise - Vehicle,2,10,234
-Noise - Vehicle,2,11,196
-Noise - Vehicle,2,12,207
-Noise - Vehicle,2,13,228
-Noise - Vehicle,2,14,254
-Noise - Vehicle,2,15,295
-Noise - Vehicle,2,16,314
+Noise - Vehicle,2,5,140
+Noise - Vehicle,2,6,160
+Noise - Vehicle,2,7,175
+Noise - Vehicle,2,8,221
+Noise - Vehicle,2,9,230
+Noise - Vehicle,2,10,233
+Noise - Vehicle,2,11,202
+Noise - Vehicle,2,12,204
+Noise - Vehicle,2,13,213
+Noise - Vehicle,2,14,252
+Noise - Vehicle,2,15,301
+Noise - Vehicle,2,16,317
 Noise - Vehicle,2,17,329
-Noise - Vehicle,2,18,375
-Noise - Vehicle,2,19,453
-Noise - Vehicle,2,20,393
-Noise - Vehicle,2,21,461
-Noise - Vehicle,2,22,531
-Noise - Vehicle,2,23,444
-Noise - Vehicle,3,0,360
-Noise - Vehicle,3,1,233
-Noise - Vehicle,3,2,147
+Noise - Vehicle,2,18,377
+Noise - Vehicle,2,19,454
+Noise - Vehicle,2,20,397
+Noise - Vehicle,2,21,471
+Noise - Vehicle,2,22,537
+Noise - Vehicle,2,23,442
+Noise - Vehicle,3,0,361
+Noise - Vehicle,3,1,232
+Noise - Vehicle,3,2,146
 Noise - Vehicle,3,3,108
-Noise - Vehicle,3,4,119
-Noise - Vehicle,3,5,131
-Noise - Vehicle,3,6,145
-Noise - Vehicle,3,7,201
-Noise - Vehicle,3,8,308
-Noise - Vehicle,3,9,249
-Noise - Vehicle,3,10,256
-Noise - Vehicle,3,11,320
-Noise - Vehicle,3,12,264
-Noise - Vehicle,3,13,220
-Noise - Vehicle,3,14,252
-Noise - Vehicle,3,15,303
-Noise - Vehicle,3,16,332
-Noise - Vehicle,3,17,356
-Noise - Vehicle,3,18,353
-Noise - Vehicle,3,19,413
-Noise - Vehicle,3,20,448
-Noise - Vehicle,3,21,437
-Noise - Vehicle,3,22,525
+Noise - Vehicle,3,4,117
+Noise - Vehicle,3,5,132
+Noise - Vehicle,3,6,149
+Noise - Vehicle,3,7,202
+Noise - Vehicle,3,8,305
+Noise - Vehicle,3,9,251
+Noise - Vehicle,3,10,257
+Noise - Vehicle,3,11,319
+Noise - Vehicle,3,12,261
+Noise - Vehicle,3,13,216
+Noise - Vehicle,3,14,254
+Noise - Vehicle,3,15,309
+Noise - Vehicle,3,16,330
+Noise - Vehicle,3,17,354
+Noise - Vehicle,3,18,356
+Noise - Vehicle,3,19,407
+Noise - Vehicle,3,20,443
+Noise - Vehicle,3,21,436
+Noise - Vehicle,3,22,521
 Noise - Vehicle,3,23,457
-Noise - Vehicle,4,0,432
-Noise - Vehicle,4,1,237
-Noise - Vehicle,4,2,203
-Noise - Vehicle,4,3,121
+Noise - Vehicle,4,0,436
+Noise - Vehicle,4,1,238
+Noise - Vehicle,4,2,204
+Noise - Vehicle,4,3,119
 Noise - Vehicle,4,4,107
-Noise - Vehicle,4,5,123
-Noise - Vehicle,4,6,113
-Noise - Vehicle,4,7,141
-Noise - Vehicle,4,8,260
-Noise - Vehicle,4,9,279
-Noise - Vehicle,4,10,228
-Noise - Vehicle,4,11,215
-Noise - Vehicle,4,12,264
-Noise - Vehicle,4,13,273
-Noise - Vehicle,4,14,301
-Noise - Vehicle,4,15,324
-Noise - Vehicle,4,16,305
-Noise - Vehicle,4,17,400
-Noise - Vehicle,4,18,432
-Noise - Vehicle,4,19,470
+Noise - Vehicle,4,5,124
+Noise - Vehicle,4,6,112
+Noise - Vehicle,4,7,140
+Noise - Vehicle,4,8,254
+Noise - Vehicle,4,9,283
+Noise - Vehicle,4,10,229
+Noise - Vehicle,4,11,213
+Noise - Vehicle,4,12,262
+Noise - Vehicle,4,13,282
+Noise - Vehicle,4,14,299
+Noise - Vehicle,4,15,326
+Noise - Vehicle,4,16,304
+Noise - Vehicle,4,17,399
+Noise - Vehicle,4,18,428
+Noise - Vehicle,4,19,473
 Noise - Vehicle,4,20,542
-Noise - Vehicle,4,21,602
-Noise - Vehicle,4,22,686
-Noise - Vehicle,4,23,708
-Noise - Vehicle,5,0,676
-Noise - Vehicle,5,1,478
-Noise - Vehicle,5,2,348
-Noise - Vehicle,5,3,270
-Noise - Vehicle,5,4,281
-Noise - Vehicle,5,5,146
-Noise - Vehicle,5,6,143
+Noise - Vehicle,4,21,614
+Noise - Vehicle,4,22,692
+Noise - Vehicle,4,23,698
+Noise - Vehicle,5,0,684
+Noise - Vehicle,5,1,481
+Noise - Vehicle,5,2,346
+Noise - Vehicle,5,3,269
+Noise - Vehicle,5,4,278
+Noise - Vehicle,5,5,143
+Noise - Vehicle,5,6,139
 Noise - Vehicle,5,7,109
-Noise - Vehicle,5,8,174
-Noise - Vehicle,5,9,224
-Noise - Vehicle,5,10,255
-Noise - Vehicle,5,11,260
-Noise - Vehicle,5,12,254
-Noise - Vehicle,5,13,312
-Noise - Vehicle,5,14,325
-Noise - Vehicle,5,15,333
-Noise - Vehicle,5,16,315
-Noise - Vehicle,5,17,364
-Noise - Vehicle,5,18,442
-Noise - Vehicle,5,19,559
-Noise - Vehicle,5,20,515
-Noise - Vehicle,5,21,608
-Noise - Vehicle,5,22,728
-Noise - Vehicle,5,23,629
-Noise - Vehicle,6,0,683
-Noise - Vehicle,6,1,480
-Noise - Vehicle,6,2,377
-Noise - Vehicle,6,3,318
-Noise - Vehicle,6,4,364
-Noise - Vehicle,6,5,213
-Noise - Vehicle,6,6,150
+Noise - Vehicle,5,8,176
+Noise - Vehicle,5,9,230
+Noise - Vehicle,5,10,252
+Noise - Vehicle,5,11,261
+Noise - Vehicle,5,12,256
+Noise - Vehicle,5,13,316
+Noise - Vehicle,5,14,331
+Noise - Vehicle,5,15,336
+Noise - Vehicle,5,16,313
+Noise - Vehicle,5,17,371
+Noise - Vehicle,5,18,454
+Noise - Vehicle,5,19,568
+Noise - Vehicle,5,20,514
+Noise - Vehicle,5,21,615
+Noise - Vehicle,5,22,734
+Noise - Vehicle,5,23,635
+Noise - Vehicle,6,0,694
+Noise - Vehicle,6,1,488
+Noise - Vehicle,6,2,378
+Noise - Vehicle,6,3,335
+Noise - Vehicle,6,4,369
+Noise - Vehicle,6,5,214
+Noise - Vehicle,6,6,146
 Noise - Vehicle,6,7,192
-Noise - Vehicle,6,8,166
+Noise - Vehicle,6,8,168
 Noise - Vehicle,6,9,172
 Noise - Vehicle,6,10,192
-Noise - Vehicle,6,11,240
-Noise - Vehicle,6,12,307
+Noise - Vehicle,6,11,236
+Noise - Vehicle,6,12,305
 Noise - Vehicle,6,13,329
-Noise - Vehicle,6,14,332
-Noise - Vehicle,6,15,407
-Noise - Vehicle,6,16,482
+Noise - Vehicle,6,14,335
+Noise - Vehicle,6,15,412
+Noise - Vehicle,6,16,483
 Noise - Vehicle,6,17,534
-Noise - Vehicle,6,18,500
-Noise - Vehicle,6,19,531
-Noise - Vehicle,6,20,683
-Noise - Vehicle,6,21,738
-Noise - Vehicle,6,22,695
-Noise - Vehicle,6,23,633
+Noise - Vehicle,6,18,506
+Noise - Vehicle,6,19,533
+Noise - Vehicle,6,20,695
+Noise - Vehicle,6,21,742
+Noise - Vehicle,6,22,700
+Noise - Vehicle,6,23,638
