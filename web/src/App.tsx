@@ -7,6 +7,7 @@ import MapView, { HOME, type HeatPoints, type View } from "./MapView";
 import Search from "./Search";
 import { Drivers, Forecast, Honesty, When } from "./Sections";
 import { downloadCsv } from "./csv";
+import { targetWeekLabel } from "./verdict";
 
 const LENSES: { id: Lens; label: string }[] = [
   { id: "complaints", label: "Complaints" },
@@ -168,7 +169,7 @@ export default function App() {
               <div><dt>complaints, damped</dt><dd>{fmt(totalDays)}</dd></div>
               <div><dt>blocks (~250 m)</dt><dd>{fmt(c.h3.length)}</dd></div>
               <div><dt>deviance explained</dt><dd>{s.spatial_cv.full.d2_poisson.toFixed(2)} <small>vs {s.spatial_cv.units_only.d2_poisson.toFixed(2)} housing only</small></dd></div>
-              <div><dt>forecast next week</dt><dd>{fmt(nextWeek)}</dd></div>
+              <div><dt>forecast, {targetWeekLabel(b.forecast.target_week)}</dt><dd>{fmt(nextWeek)}</dd></div>
             </dl>
             <Search onPick={findAddress} />
             {found && <p className="found">{found}</p>}

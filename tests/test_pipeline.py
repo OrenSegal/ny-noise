@@ -30,6 +30,14 @@ def test_trailing_partial_week_is_dropped():
     assert p["week"].max() == pd.Timestamp("2024-01-08")
 
 
+def test_leading_partial_week_is_dropped():
+    raw = raw_rows()
+    raw = raw[raw["created"] >= "2024-01-06"]  # starts on the Saturday of week 1, as an ingest from the 1st of a month does
+    p = data.weekly_panel(raw, min_total=1)
+    data.validate(p)
+    assert p["week"].min() == pd.Timestamp("2024-01-08")  # a 2-day "week" is not an observation of a week
+
+
 def test_zero_weeks_are_filled():
     raw = raw_rows()
     raw = raw[~((raw["zip"] == "12345") & (raw["created"].between("2024-01-08", "2024-01-14 23:59")))]
@@ -159,6 +167,10 @@ def test_baselines_hand_computed_and_mase_is_scaled_by_last_week():
         ses = 0.5 * v + 0.5 * ses
     assert b["exp_smoothing"][row] == pytest.approx(ses)
     assert b["blend_last_week_mean_4"][row] == pytest.approx((n[i] + n[i - 3:i + 1].mean()) / 2)
+    assert b["last_week"][row] == pytest.approx(n[i]) and b["mean_4_weeks"][row] == pytest.approx(n[i - 3:i + 1].mean())
+    # the row at week i forecasts week i+1, so "same week last year" is week i+1-52
+    assert b["same_week_last_year"][row] == pytest.approx(n[i - 51])
+    assert f.loc[row, "target_week"] == panel["week"].iloc[i + 1] and f.loc[row, "y"] == n[i + 1]
     y = np.array([10.0, 20.0])
     assert model.score(y, y + 2, mase_scale=4.0)["mase"] == pytest.approx(0.5)
 

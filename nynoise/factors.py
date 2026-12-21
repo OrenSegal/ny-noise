@@ -1,8 +1,9 @@
 """Urban noise drivers on an H3 hex grid (resolution 9, ~174 m edge).
 
 Run `python -m nynoise.factors` after `python -m nynoise.data`. Writes data/cells.csv.gz:
-one row per hex cell with complaint counts over the last 104 weeks and ~20 measured
-features of the built environment around the cell centre.
+one row per hex cell with complaint counts over the last 104 weeks and the measured
+features the spatial model reads (spatial.FEATURES): sound sources averaged over the
+cell's homes, distances from the cell centre, and census tenure and income.
 
 Sources (each cached under data/raw/factors/, re-used on re-runs):
   311 noise complaints (already in data/raw/), NYC DOB after-hours construction variances,
@@ -33,6 +34,7 @@ R_NEAR = 1000.0  # feet (~300 m): "within a short walk", used for roads, rail an
 # Venue exposure at homes: inverse-square fall-off of sound with a 30 m reference distance.
 D0_FT, DMIN_FT, DMAX_FT = 98.4, 32.8, 492.1  # 30 m reference, 10 m floor, ignore beyond 150 m
 BBOX = (40.477, -74.259, 40.918, -73.700)  # south, west, north, east
+OVERPASS_HOSTS = ("overpass-api.de", "overpass.kumi.systems", "overpass.private.coffee")  # tried in turn
 NYC_COUNTIES = ("New York", "Kings", "Queens", "Bronx", "Richmond")
 TO_FT = Transformer.from_crs("EPSG:4326", "EPSG:2263", always_xy=True)
 AIRPORTS = {"lga": (40.7769, -73.8740), "jfk": (40.6413, -73.7781), "ewr": (40.6895, -74.1745)}
@@ -93,13 +95,20 @@ def _overpass(body: str) -> dict:
 
     s, w, n, e = BBOX
     q = f"[out:json][timeout:180][bbox:{s},{w},{n},{e}];({body});out geom tags;"
+    r = None
     for i in range(6):
-        r = requests.post("https://overpass-api.de/api/interpreter", data={"data": q}, timeout=300,
-                          headers={"User-Agent": "ny-noise-research/0.1"})
-        if r.status_code == 200:
-            return r.json()
+        try:  # a dropped connection is retried like a busy server: one blip must not fail the weekly refresh
+            r = requests.post(f"https://{OVERPASS_HOSTS[i % len(OVERPASS_HOSTS)]}/api/interpreter", data={"data": q},
+                              timeout=300, headers={"User-Agent": "ny-noise-research/0.1"})
+            if r.status_code == 200 and "remark" not in (out := r.json()):  # a remark means a partial answer
+                return out
+        except (requests.Timeout, requests.ConnectionError):
+            pass
         time.sleep(10 * 2 ** i)
+    if r is None:
+        raise RuntimeError("Overpass unreachable; re-run to resume from cache")
     r.raise_for_status()
+    raise RuntimeError(f"Overpass kept answering with an error: {r.json()['remark']}")
 
 
 def fetch_all(since: str) -> dict:
@@ -147,13 +156,19 @@ def fetch_all(since: str) -> dict:
 def _census_reporter(county: str) -> dict:
     import requests
 
+    r = None
     for i in range(5):
-        r = requests.get("https://api.censusreporter.org/1.0/data/show/latest", timeout=120,
-                         params={"table_ids": "B25003,B19013", "geo_ids": f"140|05000US36{county}"},
-                         headers={"User-Agent": "ny-noise-research"})
-        if r.status_code == 200:
-            return r.json()
+        try:
+            r = requests.get("https://api.censusreporter.org/1.0/data/show/latest", timeout=120,
+                             params={"table_ids": "B25003,B19013", "geo_ids": f"140|05000US36{county}"},
+                             headers={"User-Agent": "ny-noise-research"})
+            if r.status_code == 200:
+                return r.json()
+        except (requests.Timeout, requests.ConnectionError):
+            pass
         time.sleep(5 * 2 ** i)
+    if r is None:
+        raise RuntimeError("Census Reporter unreachable; re-run to resume from cache")
     r.raise_for_status()
 
 
