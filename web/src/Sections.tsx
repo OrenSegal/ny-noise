@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { type Bundle, TYPE_COLORS, fmt, pct } from "./data";
 import PlotFigure, { Plot, plotStyle } from "./Plot";
-import { skillSentence } from "./verdict";
+import { skillSentence, targetWeekLabel } from "./verdict";
 
 const GROUP_COLORS: Record<string, string> = {
   People: "#7E86A1", "Built form": "#5B6380", Business: "#8E5CF7", Nightlife: "#C2187A", Roads: "#F2552C",
@@ -82,16 +82,16 @@ export function Forecast({ b, zip, setZip }: { b: Bundle; zip: string; setZip: (
   const ranked = useMemo(() => f.zips.slice().sort((a, b2) => (b2.pred - b2.typical) - (a.pred - a.typical)), [f]);
   const hist = f.weeks.map((w, k) => ({ week: d(w), n: z.n[k] }));
   const bt = f.bt_weeks.map((w, k) => ({ week: d(w), pred: z.bt.pred[k], lo: z.bt.lo[k], hi: z.bt.hi[k] })).filter((r) => r.pred !== null);
-  const tw = d(f.target_week);
+  const tw = d(f.target_week), label = targetWeekLabel(f.target_week);
   const total = f.zips.reduce((a, x) => a + x.pred, 0), last = f.zips.reduce((a, x) => a + x.last, 0);
   return (
     <section className="sec" id="forecast">
-      <h2>Next week, ZIP by ZIP</h2>
+      <h2>{label[0].toUpperCase() + label.slice(1)}, ZIP by ZIP</h2>
       <p className="lede">A separate model forecasts the week of <b>{tw.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}</b>:
-        {" "}<b>{fmt(total)}</b> complaints across {f.zips.length} ZIP codes, {total < last ? "down" : "up"} {pct(Math.abs(total / last - 1))} on last week, each with an 80% range.</p>
+        {" "}<b>{fmt(total)}</b> complaints across {f.zips.length} ZIP codes, {total < last ? "down" : "up"} {pct(Math.abs(total / last - 1))} on the week before, each with an 80% range.{label !== "next week" && " That week is over: the weekly refresh is running late."}</p>
       <div className="grid2">
         <figure className="figure">
-          <h3>ZIP {z.zip}: the last two years, the backtest and next week</h3>
+          <h3>ZIP {z.zip}: the last two years, the backtest and {label}</h3>
           <PlotFigure label={`Weekly complaints and forecast for ${z.zip}`} deps={[z.zip]} make={(w) => Plot.plot({
             width: w, height: 340, style: plotStyle, marginLeft: 40, x: { type: "utc", label: null }, y: { grid: true, label: "complaints per week" },
             marks: [Plot.areaY(bt, { x: "week", y1: "lo", y2: "hi", fill: "#C2187A", fillOpacity: 0.28, curve: "step" }),
@@ -100,10 +100,10 @@ export function Forecast({ b, zip, setZip }: { b: Bundle; zip: string; setZip: (
                     Plot.ruleX([tw], { y1: z.lo, y2: z.hi, stroke: "#F2552C", strokeWidth: 8, strokeOpacity: 0.6 }),
                     Plot.dot([{ week: tw, y: z.pred }], { x: "week", y: "y", r: 6, fill: "#FFF4D6", stroke: "#F2552C", strokeWidth: 2, tip: true, title: () => `forecast ${Math.round(z.pred)} (${Math.round(z.lo)} to ${Math.round(z.hi)})` })],
           })} />
-          <figcaption>White: reported. Dashed amber: what the model forecast each week of the holdout, with its 80% range in magenta. The dot at the right is next week.</figcaption>
+          <figcaption>White: reported. Dashed amber: what the model forecast each week of the holdout, with its 80% range in magenta. The dot at the right is the forecast for {label}.</figcaption>
         </figure>
         <figure className="figure">
-          <h3>Furthest above their own normal next week</h3>
+          <h3>Furthest above their own normal, {label}</h3>
           <div className="scroll-list"><table className="tbl"><thead><tr><th>ZIP</th><th className="num">Forecast</th><th className="num">80% range</th><th className="num">vs normal</th></tr></thead>
             <tbody>{ranked.map((x) => <tr key={x.zip} className={x.zip === z.zip ? "sel" : ""} onClick={() => setZip(x.zip)} tabIndex={0}
               onKeyDown={(e) => e.key === "Enter" && setZip(x.zip)}>
@@ -142,7 +142,7 @@ export function Honesty({ b }: { b: Bundle }) {
                     Plot.lineY(race, { x: "week", y: "wape", stroke: "model", strokeWidth: (r) => (r.key === "model" ? 3 : 1.6), tip: { format: { x: dateFmt, y: (v: number) => pct(v, 1) } } }),
                     Plot.text(endLabels(race), { x: "week", y: "y", text: (r) => pct(r.wape, 1), dx: 6, textAnchor: "start", fill: "model" })],
           })} />
-          <figcaption>Lower is better; the end of each line is the year's error. Shaded weeks are citywide surges, 25% or more above the previous four weeks.</figcaption>
+          <figcaption>Lower is better; the end of each line is the year's error. Shaded weeks are those where the citywide total ran 25% or more above the previous four weeks.</figcaption>
         </figure>
         <figure className="figure">
           <h3>Did the 80% range hold?</h3>
