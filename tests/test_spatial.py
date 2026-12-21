@@ -139,3 +139,24 @@ def test_source_fetches_retry_a_dropped_connection(monkeypatch, fetch):
     monkeypatch.setattr(requests, "get", flaky)
     monkeypatch.setattr(factors.time, "sleep", lambda s: None)
     assert fetch() == {"elements": [], "data": {}} and len(calls) == 2  # one blip must not fail the weekly refresh
+
+
+def test_overpass_tries_the_next_host_after_an_outage_or_a_partial_answer(monkeypatch):
+    import requests
+
+    asked = []
+
+    class Reply:
+        def __init__(self, status, body): self.status_code, self.body = status, body
+        def json(self): return self.body
+
+    replies = [Reply(502, {}), Reply(200, {"elements": [], "remark": "runtime error: Query timed out"}), Reply(200, {"elements": [{"id": 1}]})]
+
+    def post(url, **kw):
+        asked.append(url.split("/")[2])
+        return replies[len(asked) - 1]
+
+    monkeypatch.setattr(requests, "post", post)
+    monkeypatch.setattr(factors.time, "sleep", lambda s: None)
+    assert factors._overpass("way;") == {"elements": [{"id": 1}]}
+    assert asked == list(factors.OVERPASS_HOSTS)

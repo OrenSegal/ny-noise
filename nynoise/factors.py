@@ -34,6 +34,7 @@ R_NEAR = 1000.0  # feet (~300 m): "within a short walk", used for roads, rail an
 # Venue exposure at homes: inverse-square fall-off of sound with a 30 m reference distance.
 D0_FT, DMIN_FT, DMAX_FT = 98.4, 32.8, 492.1  # 30 m reference, 10 m floor, ignore beyond 150 m
 BBOX = (40.477, -74.259, 40.918, -73.700)  # south, west, north, east
+OVERPASS_HOSTS = ("overpass-api.de", "overpass.kumi.systems", "overpass.private.coffee")  # tried in turn
 NYC_COUNTIES = ("New York", "Kings", "Queens", "Bronx", "Richmond")
 TO_FT = Transformer.from_crs("EPSG:4326", "EPSG:2263", always_xy=True)
 AIRPORTS = {"lga": (40.7769, -73.8740), "jfk": (40.6413, -73.7781), "ewr": (40.6895, -74.1745)}
@@ -97,16 +98,17 @@ def _overpass(body: str) -> dict:
     r = None
     for i in range(6):
         try:  # a dropped connection is retried like a busy server: one blip must not fail the weekly refresh
-            r = requests.post("https://overpass-api.de/api/interpreter", data={"data": q}, timeout=300,
-                              headers={"User-Agent": "ny-noise-research/0.1"})
-            if r.status_code == 200:
-                return r.json()
+            r = requests.post(f"https://{OVERPASS_HOSTS[i % len(OVERPASS_HOSTS)]}/api/interpreter", data={"data": q},
+                              timeout=300, headers={"User-Agent": "ny-noise-research/0.1"})
+            if r.status_code == 200 and "remark" not in (out := r.json()):  # a remark means a partial answer
+                return out
         except (requests.Timeout, requests.ConnectionError):
             pass
         time.sleep(10 * 2 ** i)
     if r is None:
         raise RuntimeError("Overpass unreachable; re-run to resume from cache")
     r.raise_for_status()
+    raise RuntimeError(f"Overpass kept answering with an error: {r.json()['remark']}")
 
 
 def fetch_all(since: str) -> dict:
