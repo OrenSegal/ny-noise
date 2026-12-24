@@ -17,7 +17,7 @@ colorama==0.4.6 ; sys_platform == 'win32'
     #   tqdm
 geopandas==1.2.0
     # via -r requirements.txt
-h3==4.5.0
+h3==4.5.1
     # via -r requirements.txt
 idna==3.20
     # via requests
