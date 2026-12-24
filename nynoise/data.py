@@ -29,6 +29,15 @@ REFRESH_DAYS = 35
 COLS = ["zip", "created", "type", "lat", "lon"]
 
 
+def read_json(r, source: str):
+    """r.json(); when the answer is not JSON, print where it came from and how it starts, then re-raise."""
+    try:
+        return r.json()
+    except ValueError:
+        print(f"{source}: status {r.status_code}, answer is not JSON: {r.text[:200]!r}", flush=True)
+        raise
+
+
 def _request(session, params: dict, tries: int = 7) -> list[dict]:
     """GET with exponential backoff on throttling/server errors."""
     headers = {"X-App-Token": os.environ["SOCRATA_APP_TOKEN"]} if os.getenv("SOCRATA_APP_TOKEN") else {}
@@ -39,7 +48,7 @@ def _request(session, params: dict, tries: int = 7) -> list[dict]:
             r = session.get(URL, params=params, headers=headers, timeout=120)
             if r.status_code not in (429, 500, 502, 503, 504):
                 r.raise_for_status()
-                return r.json()
+                return read_json(r, URL)
         except (requests.Timeout, requests.ConnectionError):
             pass
         if i == tries - 1:

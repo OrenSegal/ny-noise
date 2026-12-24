@@ -160,3 +160,27 @@ def test_overpass_tries_the_next_host_after_an_outage_or_a_partial_answer(monkey
     monkeypatch.setattr(factors.time, "sleep", lambda s: None)
     assert factors._overpass("way;") == {"elements": [{"id": 1}]}
     assert asked == list(factors.OVERPASS_HOSTS)
+
+
+@pytest.mark.parametrize("fetch, source", [
+    (lambda: factors._overpass("way;"), "https://overpass-api.de/api/interpreter"),
+    (lambda: factors._socrata("https://data.ny.gov/resource/x.json", {}), "https://data.ny.gov/resource/x.json"),
+    (lambda: factors._census_reporter("061"), "Census Reporter, county 061"),
+])
+def test_an_answer_that_is_not_json_names_its_source_status_and_start(monkeypatch, capsys, fetch, source):
+    import requests
+
+    class Html:
+        status_code = 200
+        text = "<html>" + "x" * 300
+        def raise_for_status(self): pass
+
+        def json(self):
+            raise requests.exceptions.JSONDecodeError("Expecting value", self.text, 0)
+
+    for method in ("get", "post"):
+        monkeypatch.setattr(requests, method, lambda *a, **kw: Html())
+    with pytest.raises(requests.exceptions.JSONDecodeError):
+        fetch()
+    out = capsys.readouterr().out
+    assert f"{source}: status 200, answer is not JSON: {Html.text[:200]!r}" in out

@@ -83,7 +83,7 @@ def _socrata(url: str, params: dict, page: int = 25_000) -> list[dict]:
         if r is None:
             raise RuntimeError(f"{url} unreachable; re-run to resume from cache")
         r.raise_for_status()
-        batch = r.json()
+        batch = nd.read_json(r, url)
         rows += batch
         if len(batch) < page:
             return rows
@@ -97,10 +97,11 @@ def _overpass(body: str) -> dict:
     q = f"[out:json][timeout:180][bbox:{s},{w},{n},{e}];({body});out geom tags;"
     r = None
     for i in range(6):
+        url = f"https://{OVERPASS_HOSTS[i % len(OVERPASS_HOSTS)]}/api/interpreter"
         try:  # a dropped connection is retried like a busy server: one blip must not fail the weekly refresh
-            r = requests.post(f"https://{OVERPASS_HOSTS[i % len(OVERPASS_HOSTS)]}/api/interpreter", data={"data": q},
+            r = requests.post(url, data={"data": q},
                               timeout=300, headers={"User-Agent": "ny-noise-research/0.1"})
-            if r.status_code == 200 and "remark" not in (out := r.json()):  # a remark means a partial answer
+            if r.status_code == 200 and "remark" not in (out := nd.read_json(r, url)):  # a remark means a partial answer
                 return out
         except (requests.Timeout, requests.ConnectionError):
             pass
@@ -163,7 +164,7 @@ def _census_reporter(county: str) -> dict:
                              params={"table_ids": "B25003,B19013", "geo_ids": f"140|05000US36{county}"},
                              headers={"User-Agent": "ny-noise-research"})
             if r.status_code == 200:
-                return r.json()
+                return nd.read_json(r, f"Census Reporter, county {county}")
         except (requests.Timeout, requests.ConnectionError):
             pass
         time.sleep(5 * 2 ** i)
